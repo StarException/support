@@ -1,0 +1,2 @@
+c976f4cfd8617975f32921350ac1770b9dc070b0dfeb4904b2e4db78c721091a  RemoRelay-windows-amd64.exe
+741e3c492faacf6c558e34439bfeb9729389fafdcf8d83e4332aab27e6fa4ceb  RemoRelay-windows-arm64.exe
