@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RemoDesk — 帮助与支持</title>
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="head-row">
+      <img class="logo" src="logo.png" alt="RemoDesk">
+      <div>
+        <p class="kicker">REMODESK</p>
+        <h1>帮助与支持</h1>
+        <p class="sub">零服务器高清低延迟 Mac 远程桌面与控屏</p>
+      </div>
+    </div>
+  </header>
+  <p class="langs">简体中文 · <a href="#en" lang="en">English</a> · <a href="privacy.html">隐私政策</a></p>
+
+  <p class="lead">RemoDesk 是一款面向苹果全生态（iPhone / iPad / Mac）的点对点远程桌面软件。无开发者中继服务器、端到端加密传输，画面与键鼠操作只在你自己的设备之间直连传递。</p>
+
+  <h2>联系我们</h2>
+  <p>使用过程中遇到连接问题、显示或控制疑问，或有功能建议，欢迎发送邮件至：</p>
+  <p class="mail"><a href="mailto:svensuperman@outlook.com">svensuperman@outlook.com</a></p>
+
+  <h2>快速上手</h2>
+  <ol>
+    <li><strong>在被控端 Mac 打开 RemoDesk</strong>：切到「共享本机」，按提示授权「屏幕录制」权限并点击「开启共享」。</li>
+    <li><strong>开启系统屏幕共享（用于沙盒安全键鼠控制）</strong>：在 macOS 打开「系统设置 › 通用 › 共享 › 屏幕共享」，并在 RemoDesk「键鼠控制」栏保存一次当前 macOS 登录用户名与密码，即可完成本地加密回环控制桥接。</li>
+    <li><strong>手机或 iPad 一键直连</strong>：两台设备登录同一 Apple 账号时会自动发现并出现在首页；跨账号使用时，点击 Mac 端「扫码配对 / 复制链接」添加即可。</li>
+  </ol>
+
+  <h2>常见问题</h2>
+
+  <p class="q">RemoDesk 会经过开发者服务器中转我的电脑画面吗？</p>
+  <p>不会。RemoDesk 没有自建中继或存储服务器。同账号自动发现与远程打洞信令均在你自己的 Apple iCloud 私有空间或局域网内完成，并且配对信息与信令载荷在发送前都会使用 ChaCha20-Poly1305 在本机完成端到端加密。建立连接后，音视频流与操控数据全部点对点（IPv6 直连或 NAT 穿透）直达。</p>
+
+  <p class="q">为什么要在 Mac 上开启系统的「屏幕共享」并填写本机密码？</p>
+  <p>App Store 上架版本遵循 Apple 强制 App Sandbox 沙盒安全机制，不允许第三方沙盒进程越权直接调用底层全局事件注入。RemoDesk 仅通过本机回环地址 <code>127.0.0.1:5900</code> 向系统自带的 <code>screensharingd</code> 发送轻量化键鼠控制事件与锁屏验证，密码仅保存在你本机的系统钥匙串（或受面容 ID 保护的本机钥匙串）中，绝不上传。</p>
+
+  <p class="q">免费体验时长是如何计算的？买断 Pro 后全平台通用吗？</p>
+  <p>所有新用户默认获赠 <strong>30 分钟</strong> 完整远程桌面控制体验时长。计时<strong>仅在远程桌面画面成功加载并实时操控期间</strong>运行；未连上、断网重连、切换到后台或查看购买页时都会自动暂停。购买「RemoDesk Pro 永久买断」（¥18.00 一次性非消耗型买断，无订阅）后，同一 Apple 账号可在 iPhone、iPad 与 Mac 之间通用，点击「设置 › 恢复购买」即可同步解锁。</p>
+
+  <p class="q">Mac 合盖、休眠或锁屏时还能连上吗？</p>
+  <p>在 Mac 端打开「防止电脑休眠」并保持接通电源可避免 Mac 闲置睡眠；如果设备已进入局域网睡眠，可在手机端点击卡片上的「唤醒」发送 Wake-on-LAN 魔术包。连上已锁屏的 Mac 后，支持直接输入系统登录密码解锁，也支持启用「面容 ID 快捷解锁」和「断开后自动锁屏」。</p>
+
+  <p class="q">如何在手机和 Mac 之间传文件和照片？</p>
+  <p>先在 Mac 端「共享目录」选择你想授权访问的文件夹（通过系统 Security-Scoped Bookmark 安全授权，可随时移除）。手机端在会话内打开「互传与剪贴板」或「浏览 Mac 文件目录」即可浏览、上传相册照片/文件，或将 Mac 文件下载到手机本地或相册。</p>
+
+  <section class="lang" lang="en" id="en">
+    <h1>Help &amp; Support</h1>
+    <p class="sub">RemoDesk: Zero-Server HD Remote Desktop for iPhone, iPad &amp; Mac</p>
+
+    <p class="lead">RemoDesk connects your iPhone, iPad, or Mac directly to your own Mac over end-to-end encrypted peer-to-peer UDP—with no developer relay server and zero data collection.</p>
+
+    <h2>Contact</h2>
+    <p>Questions, connection troubleshooting, or feature requests? Email us at:</p>
+    <p class="mail"><a href="mailto:svensuperman@outlook.com">svensuperman@outlook.com</a></p>
+
+    <h2>Quick Setup</h2>
+    <ol>
+      <li><strong>Prepare your host Mac</strong>: Open RemoDesk on your Mac (Host tab), grant Screen Recording permission, and enable macOS <em>System Settings › General › Sharing › Screen Sharing</em>.</li>
+      <li><strong>Save local loopback credentials</strong>: Enter your macOS account username and login password in the Host panel so the App Sandbox-compliant loopback control bridge (<code>127.0.0.1:5900</code>) can inject mouse/keyboard events and unlock the lock screen cleanly.</li>
+      <li><strong>Connect from iPhone, iPad, or Mac</strong>: Devices signed into the same Apple Account discover each other automatically via your private iCloud database. For different accounts, use the QR code or <code>remodesk://pair</code> link.</li>
+    </ol>
+
+    <h2>FAQ</h2>
+
+    <p class="q">How does the 30-minute free trial and Lifetime Pro unlock work?</p>
+    <p>You get 30 minutes of active remote desktop control for free—timed only while you are actively viewing and controlling a connected session (connecting, reconnecting, and background time do not consume quota). Purchasing <strong>RemoDesk Pro</strong> is a one-time Universal Non-Consumable purchase (no subscription) that unlocks unlimited duration across iPhone, iPad, and Mac under the same Apple Account via <strong>Restore Purchases</strong>.</p>
+
+    <p class="q">Does RemoDesk upload my screen or credentials to any developer server?</p>
+    <p>Never. All device discovery uses your local network or your own private Apple iCloud space encrypted client-side with ChaCha20-Poly1305. See our <a href="privacy.html">Privacy Policy</a> for full details.</p>
+  </section>
+
+  <footer>
+    <p><a href="privacy.html">隐私政策 / Privacy Policy</a></p>
+    <p>© 2026 吴纯沁</p>
+  </footer>
+</div>
+</body>
+</html>

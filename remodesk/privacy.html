@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RemoDesk — 隐私政策</title>
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="head-row">
+      <img class="logo" src="logo.png" alt="RemoDesk">
+      <div>
+        <p class="kicker">REMODESK</p>
+        <h1>隐私政策</h1>
+        <p class="sub">生效日期：2026 年 12 月 6 日</p>
+      </div>
+    </div>
+  </header>
+  <p class="langs">简体中文 · <a href="#en" lang="en">English</a> · <a href="index.html">帮助与支持</a></p>
+
+  <p class="lead">RemoDesk 不收集你的任何个人信息。我们没有自建账号系统，没有自有中继或统计服务器，也没有接入任何第三方分析、广告或崩溃上报工具。远程画面、系统音频、文件与键鼠操作只在你自己的设备之间点对点加密传输。</p>
+
+  <h2>存在你设备上的信息</h2>
+  <p>以下信息仅保存于你自己的设备上（部分经你的系统 iCloud 同步），开发者无法查看也无法获取：</p>
+  <ul>
+    <li><strong>设备配对档案与加密密钥</strong>：你添加的 Mac 设备名称、设备标识、网络端点以及 32 字节端到端配对密钥（PSK）保存在系统钥匙串（Keychain）中，用于认证并加密点对点连接；删除设备后即从本机移除。</li>
+    <li><strong>Mac 本机控制与解锁凭据（仅本地）</strong>：你在 Mac 被控端保存的本机系统用户名与密码，或在手机端主动选择为锁屏「面容 ID 快捷解锁」保存的解锁密码，仅保存于<strong>当前设备的本地钥匙串</strong>（设置 <code>WhenUnlockedThisDeviceOnly</code>），不会同步到 iCloud，也绝不会发送给开发者。</li>
+    <li><strong>Mac 共享目录书签</strong>：你在 Mac 端通过系统文件选择器手动授权的目录 <code>Security-Scoped Bookmark</code> 存在本机 <code>UserDefaults</code> 中，随时可以在「共享目录」列表移除。</li>
+    <li><strong>30 分钟免费体验用量与偏好设置</strong>：画质档位、触控模式、悬浮控件布局及已使用的免费体验时长存在本机钥匙串与 <code>UserDefaults</code> 中；其中免费体验时长在重装后保留在本机钥匙串中。</li>
+  </ul>
+
+  <h2>RemoDesk 会和谁通信</h2>
+  <ul>
+    <li><strong>你自己的 Apple 设备</strong>：在局域网或互联网点对点直连期间，视频帧、系统音频、剪贴板、文件与键鼠指令直接在你的控制端与被控端 Mac 之间通过基于 <code>HKDF-SHA256</code> 与 <code>ChaCha20-Poly1305</code> 加密的 UDP 通道传输，不经过开发者服务器。</li>
+    <li><strong>你的 Apple iCloud 私有空间（CloudKit 与 iCloud 键值存储）</strong>：用于同 Apple 账号自动发现在线 Mac、同步加密后的设备地址信息以及跨你名下设备的体验配额同步。所有信令数据均使用你的配对密钥在客户端以 <code>ChaCha20-Poly1305</code> 加密后再写入你自己的 iCloud 私有数据库，Apple 与开发者均无法读取明文。</li>
+    <li><strong>公共 STUN 服务器</strong>：仅在跨网直连需要获取本机公网 UDP 映射地址与端口用于 NAT 穿透时，向 Cloudflare 或 Google 公共 STUN 服务发起极轻量级端口探测请求。该请求不包含你的 Apple 账号、配对密钥或任何桌面内容。</li>
+    <li><strong>Apple App Store（StoreKit 2）</strong>：购买或「恢复购买」RemoDesk Pro 永久买断均由 Apple 官方 App Store 处理，RemoDesk 仅读取 Apple 签名的交易权限验证，我们拿不到你的支付与账单信息。</li>
+  </ul>
+
+  <h2>系统权限用途</h2>
+  <ul>
+    <li><strong>本地网络（iOS / iPadOS / macOS）</strong>：用于在家庭或办公 Wi-Fi 中通过 Bonjour 发现你名下的 Mac 并建立低延迟直连串流。</li>
+    <li><strong>屏幕录制（macOS 被控端）</strong>：仅在你开启「允许共享 / 共享本机」时使用 Apple <code>ScreenCaptureKit</code> 采集本机桌面画面与系统音频并加密发送给你自己。</li>
+    <li><strong>添加照片到相册（iOS / iPadOS）</strong>：仅采用只写权限（Add Only），仅当你在文件传输或剪贴板面板主动点击「存相册」时写入收到的图片或视频，绝不读取你相册中的现有内容。</li>
+    <li><strong>面容 ID / 触控 ID（本地认证）</strong>：仅在你开启「应用锁」或点击使用「Mac 锁屏快捷解锁」时触发系统本地生物识别验证，我们获取不到任何生物特征数据。</li>
+  </ul>
+
+  <h2>儿童</h2>
+  <p>我们不收集任何人的个人信息，包括儿童的个人信息。</p>
+
+  <h2>本政策的变更</h2>
+  <p>如应用联网方式或权限用途发生变化，我们会第一时间更新本页面并修改上方生效日期。</p>
+
+  <h2>联系我们</h2>
+  <p>对隐私政策有任何疑问，请来信至 <a href="mailto:svensuperman@outlook.com">svensuperman@outlook.com</a>。你发送的邮件地址仅用于回复你的问题。</p>
+
+  <section class="lang" lang="en" id="en">
+    <h1>Privacy Policy</h1>
+    <p class="sub">Effective date: December 6, 2026</p>
+
+    <p class="lead">RemoDesk does not collect any of your personal information. There is no developer account system, no developer-operated relay or analytics server, and no advertising or third-party tracking SDK. Screen streams, audio, files, and input events travel peer-to-peer directly between your own devices.</p>
+
+    <h2>Information stored on your device</h2>
+    <ul>
+      <li><strong>Host pairing profiles &amp; keys</strong>: Host display name, host ID, endpoints, and the 32-byte pre-shared encryption key (PSK) are stored in the system Keychain solely to authenticate and encrypt direct connections to your own Macs.</li>
+      <li><strong>Host control &amp; lock-screen credentials (device-only)</strong>: Local macOS login credentials or optional quick-unlock credentials saved on your phone are stored exclusively in this device's Keychain (<code>kSecAttrAccessibleWhenUnlockedThisDeviceOnly</code>), never synced to iCloud, and never sent to us.</li>
+      <li><strong>Shared folder bookmarks</strong>: User-selected Mac folders granted via macOS <code>Security-Scoped Bookmark</code> are saved locally and can be removed at any time.</li>
+      <li><strong>Trial usage &amp; preferences</strong>: Active session trial seconds used and display/control preferences are stored locally in Keychain and <code>UserDefaults</code>.</li>
+    </ul>
+
+    <h2>Network services RemoDesk contacts</h2>
+    <ul>
+      <li><strong>Your own Apple devices</strong>: Encrypted P2P UDP sessions using ChaCha20-Poly1305 and HKDF-SHA256 derived keys directly between controller and host.</li>
+      <li><strong>Your private Apple iCloud space (CloudKit Private Database &amp; iCloud KVS)</strong>: Encrypted client-side with your pairing key prior to upload, used for same-account discovery, endpoint signaling, and cross-device trial consistency.</li>
+      <li><strong>Public STUN servers</strong>: Minimal UDP reflexive address queries (e.g., Cloudflare/Google STUN) used solely for NAT hole-punching; no account data or desktop content is transmitted.</li>
+      <li><strong>Apple App Store (StoreKit 2)</strong>: Handles Universal Non-Consumable Pro purchase and Restore Purchases; we never access payment credentials.</li>
+    </ul>
+
+    <h2>Permissions</h2>
+    <ul>
+      <li><strong>Local Network</strong>: Bonjour LAN discovery and direct UDP streaming.</li>
+      <li><strong>Screen Recording (macOS)</strong>: Used only while hosting to capture your own Mac desktop via <code>ScreenCaptureKit</code>.</li>
+      <li><strong>Photos (Add Only, iOS/iPadOS)</strong>: Used only when you tap Save to Photos for received media; existing photos are never read.</li>
+      <li><strong>Face ID / Touch ID</strong>: Evaluated locally via Apple <code>LocalAuthentication</code> for optional App Lock and local unlock credential retrieval.</li>
+    </ul>
+
+    <h2>Children</h2>
+    <p>We do not collect personal information from anyone, including children.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this Privacy Policy: <a href="mailto:svensuperman@outlook.com">svensuperman@outlook.com</a>.</p>
+  </section>
+
+  <footer>
+    <p><a href="index.html">帮助与支持 / Support</a></p>
+    <p>© 2026 吴纯沁</p>
+  </footer>
+</div>
+</body>
+</html>
