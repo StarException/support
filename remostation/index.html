@@ -1733,7 +1733,8 @@
     <!-- Quiet Footer -->
     <footer class="footer">
       <div class="footer-links">
-        <a id="privacyFooterLink" href="./privacy.html" data-i18n="privacyLink">隐私政策</a>
+        <a id="privacyFooterLink" href="./privacy.html" data-i18n="privacyLink">隐私政策（Apple 版）</a>
+        <a id="relayPrivacyFooterLink" href="./remorelay-privacy.html" data-i18n="relayPrivacyLink">辅助工具隐私说明（RemoRelay）</a>
         <a id="footerAppStoreLink" href="https://apps.apple.com/cn/app/id6815065951" target="_blank" rel="noopener noreferrer" data-app-store-link>App Store</a>
         <a href="mailto:578853210@qq.com">578853210@qq.com</a>
         <a href="mailto:svensuperman@outlook.com">svensuperman@outlook.com</a>
@@ -1778,6 +1779,7 @@
       PURCHASE_URL_ANDROID: "https://afdian.com/item/9395c21ef21511f1b84f52540083324c",
       PURCHASE_URL_LINUX: "https://afdian.com/item/f688ebb2f21511f193dc525400c8052f",
       PRIVACY_URL: "./privacy.html",
+      RELAY_PRIVACY_URL: "./remorelay-privacy.html",
       SUPPORT_EMAIL_ZH: "578853210@qq.com",
       SUPPORT_EMAIL_EN: "svensuperman@outlook.com"
     };
@@ -1915,7 +1917,8 @@
         copyEmailBtn: "复制邮箱",
         foldHashSummary: "文件安全校验（SHA-256）",
         copyBtn: "复制",
-        privacyLink: "隐私政策",
+        privacyLink: "隐私政策（Apple 版）",
+        relayPrivacyLink: "辅助工具隐私说明（RemoRelay）",
         disclaimer: "RemoStation 与 RemoRelay 为独立开发的第三方主机串流工具，与 Sony Interactive Entertainment Inc. 无关；PlayStation、PS5 为索尼互动娱乐注册商标。",
         copiedToast: "已复制"
       },
@@ -2049,7 +2052,8 @@
         copyEmailBtn: "Copy Email",
         foldHashSummary: "Verify File Integrity (SHA-256)",
         copyBtn: "Copy",
-        privacyLink: "Privacy Policy",
+        privacyLink: "Privacy Policy (Apple)",
+        relayPrivacyLink: "RemoRelay Privacy Notice",
         disclaimer: "RemoStation and RemoRelay are independent third-party streaming utilities not affiliated with Sony Interactive Entertainment Inc. PlayStation and PS5 are registered trademarks.",
         copiedToast: "Copied"
       }
@@ -2143,6 +2147,7 @@
       ].join("\n");
 
       $("privacyFooterLink").href = CONFIG.PRIVACY_URL;
+      $("relayPrivacyFooterLink").href = CONFIG.RELAY_PRIVACY_URL;
 
       const wirePurchaseBtn = (btnId, targetURL) => {
         const btn = $(btnId);
