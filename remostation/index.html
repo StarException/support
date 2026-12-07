@@ -1458,7 +1458,7 @@
       <div class="chapter-head" style="margin-bottom: 24px;">
         <span class="kicker" data-i18n="dlKicker">全形态家庭直连基站</span>
         <h2 class="chapter-title" data-i18n="dlTitle">家中任意闲置设备，都能当基站</h2>
-        <p class="chapter-sub" data-i18n="dlSub">先免费累计试用 30 分钟；非苹果独立基站仅需一个全平台 16 位短码即可解锁（单码支持最多 5 台设备，日常断网可用），Mac 与备用 iPhone/iPad 内置免费。</p>
+        <p class="chapter-sub" data-i18n="dlSub">先免费累计试用 30 分钟；非苹果独立基站可按单平台购买（¥8）或全平台通用全家桶（¥18，最多绑定 5 台设备，日常断网可用），Mac 与备用 iPhone/iPad 内置免费。</p>
       </div>
 
       <div class="platform-tabs" role="tablist" aria-label="Base Station Platforms">
@@ -1480,7 +1480,8 @@
         </div>
         <div class="dl-actions">
           <a id="dlAndroidApkBtn" class="btn-primary" href="#" data-i18n="dlAndroidBtn">下载安卓通用 APK（v3.1.0）</a>
-          <a class="btn-emerald" href="#universal-license" data-i18n="goLicenseBtn">获取全平台通用激活码</a>
+          <a id="buyAndroidBtn" class="btn-emerald" href="#universal-license" data-i18n="buyAndBtn">获取 Android 激活码 · ¥8</a>
+          <a class="btn-glass" href="#universal-license" data-i18n="goUniversalBtn">全平台通用 · ¥18</a>
         </div>
         <div class="mini-steps">
           <span class="mini-step"><span class="step-dot">1</span><span data-i18n="andS1">安装并允许前台通知</span></span>
@@ -1524,6 +1525,7 @@
         <div class="dl-actions">
           <a id="dlAmd64Btn" class="btn-primary" href="#" data-i18n="dlWin64">下载 Windows 64 位（主流电脑）</a>
           <a id="dlArm64Btn" class="btn-glass" href="#" data-i18n="dlWinArm">Windows ARM64</a>
+          <a id="buyWindowsBtn" class="btn-emerald" href="#universal-license" data-i18n="buyWinBtn">获取 Windows 激活码 · ¥8</a>
         </div>
         <div class="mini-steps">
           <span class="mini-step"><span class="step-dot">1</span><span data-i18n="s1">电脑打开并放行权限</span></span>
@@ -1565,6 +1567,11 @@
           <span class="plat-badge">amd64 / arm64 / armv7</span>
           <span class="plat-badge">network_mode: host</span>
           <span class="plat-badge" data-i18n="badgeWebUIPort">局域网控制台 :49296</span>
+        </div>
+
+        <div class="dl-actions" style="margin-bottom: 16px;">
+          <a id="buyDockerBtn" class="btn-emerald" href="#universal-license" data-i18n="buyLinBtn">获取 Linux / NAS 激活码 · ¥8</a>
+          <a class="btn-glass" href="#universal-license" data-i18n="goUniversalBtn">全平台通用 · ¥18</a>
         </div>
 
         <div class="code-card">
@@ -1629,6 +1636,7 @@
           <a id="dlLinuxAmd64Btn" class="btn-primary" href="#" data-i18n="dlLin64">Linux x86_64</a>
           <a id="dlLinuxArm64Btn" class="btn-glass" href="#" data-i18n="dlLinArm64">ARM64（树莓派 / N1）</a>
           <a id="dlLinuxArmv7Btn" class="btn-glass" href="#" data-i18n="dlLinArmv7">ARMv7（32 位盒子）</a>
+          <a id="buyLinuxBtn" class="btn-emerald" href="#universal-license" data-i18n="buyLinBtn">获取 Linux / NAS 激活码 · ¥8</a>
         </div>
 
         <div class="disclosures">
@@ -1684,10 +1692,10 @@
 
       <!-- Unified All-Platform Offline License Card -->
       <div id="universal-license" class="obsidian-surface license-banner">
-        <span class="license-top-pill" data-i18n="licBadge">全家桶一站式激活码 · 不搞多份重复收费</span>
-        <h3 class="license-title" data-i18n="licTitle">一个全平台通用激活码，解锁全部非苹果基站</h3>
+        <span class="license-top-pill" data-i18n="licBadge">按需选择 · 单平台 ¥8 / 全平台全家桶 ¥18</span>
+        <h3 class="license-title" data-i18n="licTitle">单平台激活码仅 ¥8，全平台通用全家桶 ¥18</h3>
         <p class="license-desc" data-i18n="licDesc">
-          所有独立基站均提供 30 分钟累计免费试用（可先跑通外网 IPv6 与 5G 串流）。一次购买获取 16 位 REMO-XXXX-XXXX-XXXX 短激活码，首次激活需联网签发本机证书，之后日常断网可用（约每 7 天后台低频核验）；单码支持最多同时绑定 5 台以下设备，换机可一键解绑释放名额：
+          所有独立基站均提供 30 分钟累计免费试用（可先跑通外网 IPv6 与 5G 串流）。单平台激活码（¥8）专用于对应平台；全平台通用激活码（¥18）一码解锁以下所有非苹果基站。首次激活需联网签发 16 位短码对应的本机证书，日常断网可用（约每 7 天后台低频核验），单码最多同时绑定 5 台设备且支持一键解绑换机：
         </p>
         <div class="license-perks">
           <span class="license-perk" data-i18n="perkAnd">安卓手机 / 平板</span>
@@ -1696,11 +1704,14 @@
           <span class="license-perk" data-i18n="perkNas">Docker / NAS</span>
           <span class="license-perk" data-i18n="perkLin">Linux / 树莓派 / 软路由</span>
         </div>
-        <div class="dl-actions" style="margin-bottom: 12px;">
-          <a id="purchaseBtn" class="btn-emerald" href="#universal-license" data-i18n="buyBtn">获取全平台通用激活码 · ¥15</a>
+        <div class="dl-actions" style="margin-bottom: 12px; justify-content: center;">
+          <a id="purchaseBtn" class="btn-emerald" href="#universal-license" data-i18n="buyBtn">获取全平台通用激活码 · ¥18</a>
+          <a id="buyWinCardBtn" class="btn-glass" href="#universal-license" data-i18n="buyWinCard">Windows 单平台 · ¥8</a>
+          <a id="buyAndCardBtn" class="btn-glass" href="#universal-license" data-i18n="buyAndCard">安卓 / 电视盒 · ¥8</a>
+          <a id="buyLinCardBtn" class="btn-glass" href="#universal-license" data-i18n="buyLinCard">Linux / Docker NAS · ¥8</a>
         </div>
         <div class="license-upgrade-note" data-i18n="licLegacyUpgrade">
-          老用户免费升级承诺：此前已购买 ¥8 Windows 激活码的用户，现已免费自动解锁上述全平台基站 —— 直接在安卓、Docker NAS 或 Linux 中粘贴原激活码即可解锁，无需补差价！
+          老用户免费升级承诺：此前已购买 ¥8 Windows 旧版离线长码的用户，现已免费自动解锁上述全平台基站 —— 直接在安卓、Docker NAS 或 Linux 中粘贴原激活码即可解锁，无需补差价！
         </div>
       </div>
 
@@ -1746,21 +1757,26 @@
       ANDROID_APK_SHA256: "929b8debf107e62de10ce1fd80d0ce56f79dd293e3fb4dcdb83f6623f6e10189",
       WINDOWS_AMD64_URL: "https://dl.cyy1688.cn/remostation/RemoRelay-windows-amd64.exe",
       WINDOWS_ARM64_URL: "https://dl.cyy1688.cn/remostation/RemoRelay-windows-arm64.exe",
-      AMD64_SHA256: "6de796024f0348633e3fb3655f80746877183b70e13b068c94d4e2d8dd0ac444",
-      ARM64_SHA256: "061fb9dbe5a0c39cb5a186a6c943b7e4310f9e0abe7510aac9e05fe05766d5a0",
+      AMD64_SHA256: "98557ef3e37bc2e6e9d674cc2efd6628e26b0846ceda8a7af7779ad276fca8d3",
+      ARM64_SHA256: "d2958f4db93d84118b5b286b056867e0e1192a35bdd18b43466d6fd5f0c89dc8",
       LINUX_AMD64_URL: "https://dl.cyy1688.cn/remostation/remorelay-linux-amd64",
       LINUX_ARM64_URL: "https://dl.cyy1688.cn/remostation/remorelay-linux-arm64",
       LINUX_ARMV7_URL: "https://dl.cyy1688.cn/remostation/remorelay-linux-armv7",
-      LINUX_AMD64_SHA256: "cde125eb60fe23eaf6f76ff3c6dc9aa1eecbf51606c0d521ce74c03093dd13e0",
-      LINUX_ARM64_SHA256: "fd52d8a2abd68b8e610fdcedd49b8dc003c939dac32612deffe8c839a9600b28",
-      LINUX_ARMV7_SHA256: "2df9269e7f7f5973e4441e968d407c160db30e71231e561577676a11392303f0",
+      LINUX_AMD64_SHA256: "e9250e6be5294e63716fa1ac341b619338e61b06f414521f141de185c8d280a7",
+      LINUX_ARM64_SHA256: "366ac21015888e66432328d916f71e3167de6b66a5cc324e9dc9507c80df8be9",
+      LINUX_ARMV7_SHA256: "24cc6319b1ba378d6bd8f56efb24ea6a10e3b7d7f78cef2605b0b1f1fb16c1bb",
       DOCKER_IMAGE_CN: "ccr.ccs.tencentyun.com/remostation/remorelay:latest",
       DOCKER_IMAGE_GLOBAL: "ghcr.io/starexception/remorelay:latest",
       LINUX_INSTALL_CMD: "curl -fsSL https://starexception.github.io/support/remostation/install-linux.sh | sudo bash",
       OPENWRT_INSTALL_CMD: "wget -qO- https://raw.githubusercontent.com/StarException/RemoStation/main/windows/deploy/openwrt/install-openwrt.sh | sh",
-      UNIVERSAL_PRICE_ZH: "¥15",
+      SINGLE_PRICE_ZH: "¥8",
+      SINGLE_PRICE_EN: "$1.99",
+      UNIVERSAL_PRICE_ZH: "¥18",
       UNIVERSAL_PRICE_EN: "$2.99",
-      PURCHASE_URL: "https://afdian.com/item/29bc1dceef2311f1853c525400c8052f",
+      PURCHASE_URL: "https://afdian.com/item/1535ac26f21611f1a20c52540083324c",
+      PURCHASE_URL_WINDOWS: "https://afdian.com/item/29bc1dceef2311f1853c525400c8052f",
+      PURCHASE_URL_ANDROID: "https://afdian.com/item/9395c21ef21511f1b84f52540083324c",
+      PURCHASE_URL_LINUX: "https://afdian.com/item/f688ebb2f21511f193dc525400c8052f",
       PRIVACY_URL: "./privacy.html",
       SUPPORT_EMAIL_ZH: "578853210@qq.com",
       SUPPORT_EMAIL_EN: "svensuperman@outlook.com"
@@ -1831,7 +1847,7 @@
         platCta: "前往 App Store 免费下载试玩",
         dlKicker: "全形态家庭直连基站",
         dlTitle: "家中任意闲置设备，都能当基站",
-        dlSub: "先免费累计试用 30 分钟；非苹果独立基站仅需一个全平台 16 位短码即可解锁（单码支持最多 5 台设备，日常断网可用），Mac 与备用 iPhone/iPad 内置免费。",
+        dlSub: "先免费累计试用 30 分钟；非苹果独立基站可按单平台购买（¥8）或全平台通用全家桶（¥18，最多绑定 5 台设备，日常断网可用），Mac 与备用 iPhone/iPad 内置免费。",
         tabAndroid: "安卓手机 / 电视盒子",
         tabWindows: "Windows 电脑",
         tabDocker: "Docker / NAS",
@@ -1844,6 +1860,13 @@
         andPanelTitle: "RemoRelay Android 通用基站版（手机 · 平板 · 电视盒子）",
         andPanelSub: "一个安装包同时适配安卓手机、平板与 Android TV / 当贝 / 小米盒子 / 机顶盒，已内置 16 KB 页对齐与电视遥控器焦点导航。",
         dlAndroidBtn: "下载安卓通用 APK（v3.1.0）",
+        buyAndBtnPrefix: "获取 Android 激活码",
+        buyWinBtnPrefix: "获取 Windows 激活码",
+        buyLinBtnPrefix: "获取 Linux / NAS 激活码",
+        goUniversalPrefix: "全平台通用",
+        buyWinCardPrefix: "Windows 单平台",
+        buyAndCardPrefix: "安卓 / 电视盒",
+        buyLinCardPrefix: "Linux / Docker NAS",
         goLicenseBtn: "获取全平台通用激活码",
         andS1: "安装并允许前台通知",
         andS2: "开启基站并用 iPhone 扫码配对",
@@ -1879,16 +1902,16 @@
         applePanelSub: "Mac 端打开 App Store 版 RemoStation（3.0 起已内置）即可免费开启基站；备用旧 iPhone / iPad 前台常驻基站将随 3.1 过审上线（均包含在 Apple 通用买断中，无需购买额外激活码）。",
         appleFoldStandbyTitle: "备用 iPhone / iPad 当客厅基站的使用小技巧",
         appleFoldStandbyBody: "因 iOS 系统后台策略限制，备用 iPhone/iPad 需保持屏幕前台常驻：进入 RemoStation「设置 → 家庭直连基站 → 用这台 iPhone 当基站」并插上充电线，可打开内置的「极暗护眼息屏模式」防止 OLED 烧屏与发热。",
-        licBadge: "全家桶一站式激活码 · 不搞多份重复收费",
-        licTitle: "一个全平台通用激活码，解锁全部非苹果基站",
-        licDesc: "所有独立基站均提供 30 分钟累计免费试用（可先跑通外网 IPv6 与 5G 串流）。一次购买获取 16 位 REMO-XXXX-XXXX-XXXX 短激活码，首次激活需联网签发本机证书，之后日常断网可用（约每 7 天后台低频核验）；单码支持最多同时绑定 5 台以下设备，换机可一键解绑释放名额：",
+        licBadge: "按需选择 · 单平台 ¥8 / 全平台全家桶 ¥18",
+        licTitle: "单平台激活码仅 ¥8，全平台通用全家桶 ¥18",
+        licDesc: "所有独立基站均提供 30 分钟累计免费试用（可先跑通外网 IPv6 与 5G 串流）。单平台激活码（¥8）专用于对应平台；全平台通用激活码（¥18）一码解锁以下所有非苹果基站。首次激活需联网签发 16 位短码对应的本机证书，日常断网可用（约每 7 天后台低频核验），单码最多同时绑定 5 台设备且支持一键解绑换机：",
         perkAnd: "安卓手机 / 平板",
         perkTv: "安卓电视 / 盒子",
         perkWin: "Windows 电脑",
         perkNas: "Docker / NAS",
         perkLin: "Linux / 树莓派 / 软路由",
         buyBtnPrefix: "获取全平台通用激活码",
-        licLegacyUpgrade: "老用户免费升级承诺：此前已购买 ¥8 Windows 激活码的用户，现已免费自动解锁上述全平台基站 —— 直接在安卓、Docker NAS 或 Linux 中粘贴原激活码即可解锁，无需补差价！",
+        licLegacyUpgrade: "老用户免费升级承诺：此前已购买 ¥8 Windows 旧版离线长码的用户，现已免费自动解锁上述全平台基站 —— 直接在安卓、Docker NAS 或 Linux 中粘贴原激活码即可解锁，无需补差价！",
         copyEmailBtn: "复制邮箱",
         foldHashSummary: "文件安全校验（SHA-256）",
         copyBtn: "复制",
@@ -1958,7 +1981,7 @@
         platCta: "Download Free on the App Store",
         dlKicker: "Multi-Platform Base Station",
         dlTitle: "Turn Any Spare Device Into Your Base Station",
-        dlSub: "Every standalone station includes a cumulative 30-minute free trial. One universal 16-char key unlocks all non-Apple platforms (up to 5 devices, usable offline day-to-day); Mac (3.0+) & spare iPhone/iPad (coming in 3.1) are included free.",
+        dlSub: "Every standalone station includes a cumulative 30-minute free trial. Choose a single-platform key ($1.99) or the Universal Bundle ($2.99, up to 5 devices, offline-capable); Mac (3.0+) & spare iPhone/iPad (coming in 3.1) are included free.",
         tabAndroid: "Android Phone / TV Box",
         tabWindows: "Windows PC",
         tabDocker: "Docker / NAS",
@@ -1971,6 +1994,13 @@
         andPanelTitle: "RemoRelay for Android (Phone · Tablet · Android TV)",
         andPanelSub: "One universal APK built for Android phones, tablets, and TV boxes with 16 KB page-aligned native libs and full TV remote D-Pad focus support.",
         dlAndroidBtn: "Download Universal APK (v3.1.0)",
+        buyAndBtnPrefix: "Android Key",
+        buyWinBtnPrefix: "Windows Key",
+        buyLinBtnPrefix: "Linux / NAS Key",
+        goUniversalPrefix: "Universal Bundle",
+        buyWinCardPrefix: "Windows Only",
+        buyAndCardPrefix: "Android / TV",
+        buyLinCardPrefix: "Linux / Docker NAS",
         goLicenseBtn: "Get Universal License Key",
         andS1: "Install & allow notification",
         andS2: "Start service & scan QR",
@@ -2006,15 +2036,15 @@
         applePanelSub: "Enable Base Station free inside RemoStation on Mac (available in 3.0+); spare iPhone/iPad standby station arrives with 3.1 on the App Store — both included free with your Apple Universal Purchase.",
         appleFoldStandbyTitle: "Tips for Spare iPhone / iPad Standby Station",
         appleFoldStandbyBody: "Because iOS restricts background sockets, keep RemoStation open on screen in Settings -> Home Base Station -> Use This iPhone as Base Station, plug in power, and enable Dim Screen to protect OLED displays.",
-        licBadge: "One-Time Universal Bundle · No Per-Device Tax",
-        licTitle: "One Universal Key Unlocks All Non-Apple Base Stations",
-        licDesc: "Test freely for 30 cumulative minutes first. A single 16-char REMO-XXXX-XXXX-XXXX key exchanges online once for a device-bound certificate — usable offline day-to-day (~7-day background check), valid for up to 5 active devices with one-click unbind:",
+        licBadge: "Flexible Options · Single Platform $1.99 / Universal $2.99",
+        licTitle: "Single-Platform Key $1.99, or Universal Bundle $2.99",
+        licDesc: "Test freely for 30 cumulative minutes first. Single-platform keys unlock one chosen platform; the Universal Bundle unlocks all non-Apple platforms below. Exchanges once online for a device certificate (~7-day background check, usable offline daily), up to 5 devices with one-click unbind:",
         perkAnd: "Android Phone / Tablet",
         perkTv: "Android TV / Box",
         perkWin: "Windows PC",
         perkNas: "Docker / NAS",
         perkLin: "Linux / Pi / OpenWrt",
-        buyBtnPrefix: "Get Universal License Key",
+        buyBtnPrefix: "Get Universal Bundle",
         licLegacyUpgrade: "Free Upgrade for Legacy ¥8 Windows Key Holders: Existing Windows license keys automatically unlock Android, Docker NAS, Linux, and OpenWrt at no extra charge!",
         copyEmailBtn: "Copy Email",
         foldHashSummary: "Verify File Integrity (SHA-256)",
@@ -2114,18 +2144,30 @@
 
       $("privacyFooterLink").href = CONFIG.PRIVACY_URL;
 
-      const buyBtn = $("purchaseBtn");
-      if (CONFIG.PURCHASE_URL) {
-        buyBtn.href = CONFIG.PURCHASE_URL;
-        buyBtn.target = "_blank";
-        buyBtn.rel = "noopener noreferrer";
-      } else {
-        buyBtn.href = "#universal-license";
-        buyBtn.onclick = (ev) => {
-          ev.preventDefault();
-          $("contactFallback").hidden = false;
-        };
-      }
+      const wirePurchaseBtn = (btnId, targetURL) => {
+        const btn = $(btnId);
+        if (!btn) return;
+        if (targetURL) {
+          btn.href = targetURL;
+          btn.target = "_blank";
+          btn.rel = "noopener noreferrer";
+          btn.onclick = null;
+        } else {
+          btn.href = "#universal-license";
+          btn.onclick = (ev) => {
+            ev.preventDefault();
+            $("contactFallback").hidden = false;
+          };
+        }
+      };
+      wirePurchaseBtn("purchaseBtn", CONFIG.PURCHASE_URL);
+      wirePurchaseBtn("buyWindowsBtn", CONFIG.PURCHASE_URL_WINDOWS);
+      wirePurchaseBtn("buyWinCardBtn", CONFIG.PURCHASE_URL_WINDOWS);
+      wirePurchaseBtn("buyAndroidBtn", CONFIG.PURCHASE_URL_ANDROID);
+      wirePurchaseBtn("buyAndCardBtn", CONFIG.PURCHASE_URL_ANDROID);
+      wirePurchaseBtn("buyDockerBtn", CONFIG.PURCHASE_URL_LINUX);
+      wirePurchaseBtn("buyLinuxBtn", CONFIG.PURCHASE_URL_LINUX);
+      wirePurchaseBtn("buyLinCardBtn", CONFIG.PURCHASE_URL_LINUX);
     }
 
     function applyLanguage(lang) {
@@ -2139,8 +2181,19 @@
           el.textContent = dict[key];
         }
       }
-      const price = lang === "en-US" ? CONFIG.UNIVERSAL_PRICE_EN : CONFIG.UNIVERSAL_PRICE_ZH;
-      $("purchaseBtn").textContent = `${dict.buyBtnPrefix} · ${price}`;
+      const singlePrice = lang === "en-US" ? CONFIG.SINGLE_PRICE_EN : CONFIG.SINGLE_PRICE_ZH;
+      const uniPrice = lang === "en-US" ? CONFIG.UNIVERSAL_PRICE_EN : CONFIG.UNIVERSAL_PRICE_ZH;
+      $("purchaseBtn").textContent = `${dict.buyBtnPrefix} · ${uniPrice}`;
+      $("buyAndroidBtn").textContent = `${dict.buyAndBtnPrefix} · ${singlePrice}`;
+      $("buyWindowsBtn").textContent = `${dict.buyWinBtnPrefix} · ${singlePrice}`;
+      $("buyDockerBtn").textContent = `${dict.buyLinBtnPrefix} · ${singlePrice}`;
+      $("buyLinuxBtn").textContent = `${dict.buyLinBtnPrefix} · ${singlePrice}`;
+      $("buyWinCardBtn").textContent = `${dict.buyWinCardPrefix} · ${singlePrice}`;
+      $("buyAndCardBtn").textContent = `${dict.buyAndCardPrefix} · ${singlePrice}`;
+      $("buyLinCardBtn").textContent = `${dict.buyLinCardPrefix} · ${singlePrice}`;
+      for (const el of document.querySelectorAll('[data-i18n="goUniversalBtn"]')) {
+        el.textContent = `${dict.goUniversalPrefix} · ${uniPrice}`;
+      }
 
       for (const block of document.querySelectorAll("[data-lang-block]")) {
         block.hidden = block.getAttribute("data-lang-block") !== lang;
