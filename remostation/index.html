@@ -1581,7 +1581,7 @@
           </div>
           <pre id="dockerComposeCode" class="mono">services:
   remorelay:
-    image: ccr.ccs.tencentyun.com/remostation/remorelay:latest
+    image: api.cyy1688.cn/remostation/remorelay:latest
     container_name: remorelay
     network_mode: host
     restart: unless-stopped
@@ -1597,16 +1597,21 @@
             <span data-i18n="dockerRunCnTitle">国内镜像极速启动（docker run）</span>
             <button id="copyDockerCnBtn" class="copy-mini" type="button" data-i18n="copyBtn">复制</button>
           </div>
-          <pre id="dockerRunCnCode" class="mono">docker run -d --name remorelay --network host --restart unless-stopped -v /volume1/docker/remorelay:/data ccr.ccs.tencentyun.com/remostation/remorelay:latest</pre>
+          <pre id="dockerRunCnCode" class="mono">docker run -d --name remorelay --network host --restart unless-stopped -v /volume1/docker/remorelay:/data api.cyy1688.cn/remostation/remorelay:latest</pre>
         </div>
 
         <div class="disclosures">
           <details class="clean-fold">
-            <summary data-i18n="dockerFoldGlobalTitle">海外服务器 / GitHub Container Registry 镜像地址</summary>
+            <summary data-i18n="dockerFoldGlobalTitle">直接拉取地址 & 离线导入包（群晖 / 飞牛图形界面导入）</summary>
             <div class="fold-body">
-              <div class="hash-line">
-                <span id="dockerGlobalImageText" class="hash-val mono">ghcr.io/starexception/remorelay:latest</span>
+              <div class="hash-line" style="margin-bottom: 10px;">
+                <span id="dockerGlobalImageText" class="hash-val mono">api.cyy1688.cn/remostation/remorelay:latest</span>
                 <button id="copyDockerGlobalBtn" class="copy-mini" type="button" data-i18n="copyBtn">复制</button>
+              </div>
+              <p style="margin: 0 0 10px; font-size: 13px; opacity: .88;" data-i18n="dockerOfflineHint">也可直接下载离线镜像包在群晖 Container Manager / 飞牛 Docker「映像 -&gt; 从文件导入」导入，或执行：docker load -i remorelay-docker-amd64.tar.gz</p>
+              <div class="dl-actions">
+                <a id="dlDockerAmd64Btn" class="btn-glass" href="https://dl.cyy1688.cn/remostation/remorelay-docker-amd64.tar.gz" data-i18n="dlDockerAmd64Btn">离线镜像包 x86_64 (.tar.gz)</a>
+                <a id="dlDockerArm64Btn" class="btn-glass" href="https://dl.cyy1688.cn/remostation/remorelay-docker-arm64.tar.gz" data-i18n="dlDockerArm64Btn">离线镜像包 ARM64 (.tar.gz)</a>
               </div>
             </div>
           </details>
@@ -1766,8 +1771,10 @@
       LINUX_AMD64_SHA256: "1b1abb42fbe6ad2f0830da976a903d7aba453700bd59607329d2712895c3a8db",
       LINUX_ARM64_SHA256: "d90486ceacb7e030d054a86b2549b996c5b563c52df8d532581a30de7a87a4c7",
       LINUX_ARMV7_SHA256: "d9de9395b67b80eea956f18ffcebc91472235530bb909ce349f4623358b5a503",
-      DOCKER_IMAGE_CN: "ccr.ccs.tencentyun.com/remostation/remorelay:latest",
-      DOCKER_IMAGE_GLOBAL: "ghcr.io/starexception/remorelay:latest",
+      DOCKER_IMAGE_CN: "api.cyy1688.cn/remostation/remorelay:latest",
+      DOCKER_IMAGE_GLOBAL: "api.cyy1688.cn/remostation/remorelay:latest",
+      DOCKER_TAR_AMD64_URL: "https://dl.cyy1688.cn/remostation/remorelay-docker-amd64.tar.gz",
+      DOCKER_TAR_ARM64_URL: "https://dl.cyy1688.cn/remostation/remorelay-docker-arm64.tar.gz",
       LINUX_INSTALL_CMD: "curl -fsSL https://starexception.github.io/support/remostation/install-linux.sh | sudo bash",
       OPENWRT_INSTALL_CMD: "wget -qO- https://raw.githubusercontent.com/StarException/RemoStation/main/windows/deploy/openwrt/install-openwrt.sh | sh",
       SINGLE_PRICE_ZH: "¥8",
@@ -1890,7 +1897,10 @@
         dockerPanelSub: "极简 Scratch 静态镜像，零功耗 24 小时守护 PS5。部署后在局域网浏览器访问 http://NAS_IP:49296 即可手机扫码绑定与输入激活码。",
         dockerComposeTitle: "docker-compose.yml（推荐，支持填写 REMORELAY_LICENSE 自动激活）",
         dockerRunCnTitle: "国内镜像极速启动（docker run）",
-        dockerFoldGlobalTitle: "海外服务器 / GitHub Container Registry 镜像地址",
+        dockerFoldGlobalTitle: "直接拉取地址 & 离线导入包（群晖 / 飞牛图形界面导入）",
+        dockerOfflineHint: "也可直接下载离线镜像包在群晖 Container Manager / 飞牛 Docker「映像 -> 从文件导入」导入，或执行：docker load -i remorelay-docker-amd64.tar.gz",
+        dlDockerAmd64Btn: "离线镜像包 x86_64 (.tar.gz)",
+        dlDockerArm64Btn: "离线镜像包 ARM64 (.tar.gz)",
         dockerFoldTipsTitle: "NAS 部署注意事项（必读）",
         dockerFoldTipsBody: "必须选择 host（与宿主机共享网络）模式，否则容器无法收到 PS5 局域网唤醒广播和公网 IPv6；群晖 / 飞牛用户若开启了系统防火墙，请放行 UDP 49295 与 TCP 49296（仅允许局域网访问）。",
         linuxPanelTitle: "Linux · 树莓派 · Armbian / 斐讯 N1 · OpenWrt 软路由",
@@ -2025,7 +2035,10 @@
         dockerPanelSub: "Tiny scratch-based multi-arch container built for 24/7 low-power NAS hosting. Open http://<NAS_IP>:49296 in any LAN browser to scan QR or enter your license key.",
         dockerComposeTitle: "docker-compose.yml (supports REMORELAY_LICENSE env auto-unlock)",
         dockerRunCnTitle: "Quick start with Mainland China mirror (docker run)",
-        dockerFoldGlobalTitle: "Global / GitHub Container Registry image",
+        dockerFoldGlobalTitle: "Registry pull address & offline tarballs (GUI import)",
+        dockerOfflineHint: "Or download an offline archive and import in Synology / NAS GUI, or run: docker load -i remorelay-docker-amd64.tar.gz",
+        dlDockerAmd64Btn: "Offline Tarball x86_64 (.tar.gz)",
+        dlDockerArm64Btn: "Offline Tarball ARM64 (.tar.gz)",
         dockerFoldTipsTitle: "NAS Networking Requirements",
         dockerFoldTipsBody: "Always use host network mode so PS5 LAN wake broadcasts and native IPv6 reach the container cleanly. Allow UDP 49295 and LAN-only TCP 49296 if your NAS firewall is enabled.",
         linuxPanelTitle: "Linux · Raspberry Pi · Armbian · OpenWrt Router",
@@ -2130,6 +2143,8 @@
       $("linuxOneLinerCode").textContent = CONFIG.LINUX_INSTALL_CMD;
       $("openwrtCmdText").textContent = CONFIG.OPENWRT_INSTALL_CMD;
       $("dockerGlobalImageText").textContent = CONFIG.DOCKER_IMAGE_GLOBAL;
+      $("dlDockerAmd64Btn").href = CONFIG.DOCKER_TAR_AMD64_URL;
+      $("dlDockerArm64Btn").href = CONFIG.DOCKER_TAR_ARM64_URL;
       $("dockerRunCnCode").textContent =
         `docker run -d --name remorelay --network host --restart unless-stopped -v /volume1/docker/remorelay:/data ${CONFIG.DOCKER_IMAGE_CN}`;
       $("dockerComposeCode").textContent = [
