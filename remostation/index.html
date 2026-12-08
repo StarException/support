@@ -1410,8 +1410,8 @@
             </svg>
           </div>
           <div class="device-name">Mac</div>
-          <div class="device-desc" data-i18n="p3Sub">4K · HDR · 120 帧桌面畅玩</div>
-          <span class="device-tag" data-i18n="p3Tag">3.0 内置基站</span>
+          <div class="device-desc" data-i18n="p3Sub">桌面畅玩 · 独立基站版现已开放</div>
+          <span class="device-tag" data-i18n="p3Tag">商店审核中 · 独立版可用</span>
         </div>
 
         <!-- 5. Apple TV -->
@@ -1453,12 +1453,14 @@
         <span id="docker" class="hash-anchor"></span>
         <span id="linux" class="hash-anchor"></span>
         <span id="apple" class="hash-anchor"></span>
+        <span id="mac" class="hash-anchor"></span>
+        <span id="macos" class="hash-anchor"></span>
       </div>
 
       <div class="chapter-head" style="margin-bottom: 24px;">
         <span class="kicker" data-i18n="dlKicker">全形态家庭直连基站</span>
         <h2 class="chapter-title" data-i18n="dlTitle">家中任意闲置设备，都能当基站</h2>
-        <p class="chapter-sub" data-i18n="dlSub">先免费累计试用 30 分钟；非苹果独立基站可选单平台专用版（¥8，仅限对应平台最多绑定 5 台，不可跨平台混用）或全平台全家桶（¥18，支持 5 台任意跨平台混用，日常断网可用），Mac 与备用 iPhone/iPad 内置免费。</p>
+        <p class="chapter-sub" data-i18n="dlSub">所有独立基站均享 30 分钟累计免费试用；可选单平台专用版（¥8，仅限对应平台最多绑定 5 台，不可跨平台混用）或全平台全家桶（¥18，支持 5 台任意跨平台混用，日常断网可用）。Mac 商店版因审核受限可先用 Mac 独立基站（更新修复更快），也可等商店版过审后免费内置使用。</p>
       </div>
 
       <div class="platform-tabs" role="tablist" aria-label="Base Station Platforms">
@@ -1466,7 +1468,7 @@
         <button id="tab-windows" class="plat-tab" type="button" role="tab" aria-selected="false" data-plat-tab="windows" data-i18n="tabWindows">Windows 电脑</button>
         <button id="tab-docker" class="plat-tab" type="button" role="tab" aria-selected="false" data-plat-tab="docker" data-i18n="tabDocker">Docker / NAS</button>
         <button id="tab-linux" class="plat-tab" type="button" role="tab" aria-selected="false" data-plat-tab="linux" data-i18n="tabLinux">Linux / 树莓派 / 软路由</button>
-        <button id="tab-apple" class="plat-tab" type="button" role="tab" aria-selected="false" data-plat-tab="apple" data-i18n="tabApple">Mac / 旧 iPhone</button>
+        <button id="tab-apple" class="plat-tab" type="button" role="tab" aria-selected="false" data-plat-tab="apple" data-i18n="tabApple">Mac 独立版 / 旧 iPhone</button>
       </div>
 
       <!-- Panel 1: Android Phone + TV Box Universal APK -->
@@ -1674,22 +1676,50 @@
         </div>
       </div>
 
-      <!-- Panel 5: Apple Built-in Relay -->
+      <!-- Panel 5: Mac Standalone Relay + Apple Built-in Relay -->
       <div id="panel-apple" class="obsidian-surface dl-panel" role="tabpanel" data-plat-panel="apple" hidden>
-        <h3 class="dl-panel-title" data-i18n="applePanelTitle">Mac 内置基站 · 备用 iPhone / iPad 前台常驻基站</h3>
-        <p class="dl-panel-sub" data-i18n="applePanelSub">Mac 端打开 App Store 版 RemoStation（3.0 起已内置）即可免费开启基站；备用旧 iPhone / iPad 前台常驻基站将随 3.1 过审上线（均包含在 App Store 通用买断中，无需购买额外激活码）。</p>
+        <h3 class="dl-panel-title" data-i18n="applePanelTitle">Mac 独立直连基站版（已签名公证） · Mac / 旧 iPhone 商店内置版</h3>
+        <p class="dl-panel-sub" data-i18n="applePanelSub">由于 Mac App Store 版仍在苹果审核队列中受限，我们已同步推出经过 Apple 官方 Developer ID 签名与公证的 Mac 独立基站安装包。独立版不经过商店漫长审核，后续问题修复与网络优化都会优先在这里更快推送；你也可以选择等待 Mac App Store 过审（包含在 Apple 通用买断中免费使用）。</p>
         <div class="plat-badges">
-          <span class="plat-badge">macOS · iPhone · iPad</span>
-          <span class="plat-badge" data-i18n="badgeAppleFree">Apple 通用买断已包含，无需重复付费</span>
+          <span class="plat-badge">macOS 12+ · Apple Silicon &amp; Intel Universal</span>
+          <span class="plat-badge" data-i18n="badgeAppleNotarized">Apple 官方签名公证 · 更新修复更快</span>
+          <span class="plat-badge" data-i18n="badgeTrial30">30 分钟累计免费试用</span>
         </div>
         <div class="dl-actions">
-          <a id="applePanelAppStoreBtn" class="btn-primary" href="https://apps.apple.com/cn/app/id6815065951" target="_blank" rel="noopener noreferrer" data-i18n="platCta" data-app-store-link>前往 App Store 免费下载试玩</a>
+          <a id="dlMacDmgBtn" class="btn-primary" href="#" data-i18n="dlMacDmgBtn">下载 Mac 独立基站 DMG（v3.1.0 通用版）</a>
+          <a id="buyMacBtn" class="btn-emerald" href="#universal-license" data-i18n="buyMacBtn">获取 Mac 专用激活码 · ¥8</a>
+          <a class="btn-glass" href="#universal-license" data-i18n="goUniversalBtn">全平台通用（可跨平台） · ¥18</a>
+          <a id="applePanelAppStoreBtn" class="btn-glass" href="https://apps.apple.com/cn/app/id6815065951" target="_blank" rel="noopener noreferrer" data-i18n="appleStoreWaitBtn" data-app-store-link>前往 App Store（iOS / tvOS · 等 Mac 商店版）</a>
+        </div>
+        <div class="mini-steps">
+          <span class="mini-step"><span class="step-dot">1</span><span data-i18n="macS1">打开 DMG 拖入「应用程序」</span></span>
+          <span class="mini-step"><span class="step-dot">2</span><span data-i18n="macS2">运行基站并用 iPhone 扫码绑定</span></span>
+          <span class="mini-step"><span class="step-dot">3</span><span data-i18n="macS3">出门 5G 选基站模式畅玩</span></span>
         </div>
         <div class="disclosures">
+          <details class="clean-fold">
+            <summary data-i18n="appleFoldMacDiffTitle">Mac 独立基站版与 Mac App Store 版有什么区别？</summary>
+            <div class="fold-body" data-i18n="appleFoldMacDiffBody">
+              目前 Mac App Store 版本受限于苹果审核周期，功能迭代与网络兼容性修复难以第一时间送达。官网提供的 Mac 独立基站（RemoRelay.app）经过 Apple Developer ID 签名与公证、不卡审核且后续修复更新更快；因独立基站采用单独的授权与绑定体系，安装后需用手机重新扫码绑定一次，并提供 30 分钟累计免费试用（可选 ¥8 Mac 单平台专用码、¥18 全平台通用码或兼容早期 ¥8 离线长码）。如果您已有或更偏好纯商店生态，也可以耐心等待 Mac App Store 版过审。
+            </div>
+          </details>
           <details class="clean-fold">
             <summary data-i18n="appleFoldStandbyTitle">备用 iPhone / iPad 当客厅基站的使用小技巧</summary>
             <div class="fold-body" data-i18n="appleFoldStandbyBody">
               因 iOS 系统后台策略限制，备用 iPhone/iPad 需保持屏幕前台常驻：进入 RemoStation「设置 → 家庭直连基站 → 用这台 iPhone 当基站」并插上充电线，可打开内置的「极暗护眼息屏模式」防止 OLED 烧屏与发热。
+            </div>
+          </details>
+          <details class="clean-fold">
+            <summary data-i18n="foldHashSummary">文件安全校验（SHA-256）</summary>
+            <div class="fold-body">
+              <div class="hash-line">
+                <span id="hashMacDmgText" class="hash-val mono">macOS Universal DMG SHA-256: ...</span>
+                <button id="copyMacDmgHashBtn" class="copy-mini" type="button" data-i18n="copyBtn">复制</button>
+              </div>
+              <div class="hash-line">
+                <span class="hash-val mono">shasum -a 256 RemoRelay-macos-universal.dmg</span>
+                <button id="copyMacVerifyCmdBtn" class="copy-mini" type="button" data-i18n="copyBtn">复制</button>
+              </div>
             </div>
           </details>
         </div>
@@ -1700,9 +1730,10 @@
         <span class="license-top-pill" data-i18n="licBadge">仅限同平台使用 · 单平台专用 ¥8 / 全平台可混用 ¥18</span>
         <h3 class="license-title" data-i18n="licTitle">单平台专用仅 ¥8（不可跨平台），全平台可混用 ¥18</h3>
         <p class="license-desc" data-i18n="licDesc">
-          所有独立基站均提供 30 分钟累计免费试用（可先跑通外网 IPv6 与 5G 串流）。单平台专用码（¥8）仅限所选平台使用，不可跨平台激活（例如买了安卓码只能用于安卓手机/电视，无法激活 Windows 或 Linux/NAS）；全平台通用激活码（¥18）一码通吃以下所有非苹果基站并支持任意跨平台混用。首次激活需联网签发本机证书，日常断网可用，单码均支持最多同时绑定 5 台对应设备且支持一键解绑换机：
+          所有独立基站均提供 30 分钟累计免费试用（可先跑通外网 IPv6 与 5G 串流）。单平台专用码（¥8）仅限所选平台使用，不可跨平台激活（例如买了 Mac 或安卓码仅限对应平台，无法激活 Windows 或 Linux/NAS）；全平台通用激活码（¥18）一码通吃以下全部独立基站并支持任意跨平台混用。首次激活需联网签发本机证书，日常断网可用，单码均支持最多同时绑定 5 台对应设备且支持一键解绑换机：
         </p>
         <div class="license-perks">
+          <span class="license-perk" data-i18n="perkMac">Mac 独立基站</span>
           <span class="license-perk" data-i18n="perkAnd">安卓手机 / 平板</span>
           <span class="license-perk" data-i18n="perkTv">安卓电视 / 盒子</span>
           <span class="license-perk" data-i18n="perkWin">Windows 电脑</span>
@@ -1711,12 +1742,13 @@
         </div>
         <div class="dl-actions" style="margin-bottom: 12px; justify-content: center;">
           <a id="purchaseBtn" class="btn-emerald" href="#universal-license" data-i18n="buyBtn">获取全平台通用激活码（可跨平台混用） · ¥18</a>
+          <a id="buyMacCardBtn" class="btn-glass" href="#universal-license" data-i18n="buyMacCard">Mac 独立基站专用（不可跨平台） · ¥8</a>
           <a id="buyWinCardBtn" class="btn-glass" href="#universal-license" data-i18n="buyWinCard">Windows 单平台专用（不可跨平台） · ¥8</a>
           <a id="buyAndCardBtn" class="btn-glass" href="#universal-license" data-i18n="buyAndCard">安卓 / 电视盒专用（不可跨平台） · ¥8</a>
           <a id="buyLinCardBtn" class="btn-glass" href="#universal-license" data-i18n="buyLinCard">Linux / Docker NAS 专用（不可跨平台） · ¥8</a>
         </div>
         <div class="license-upgrade-note" data-i18n="licLegacyUpgrade">
-          老用户免费升级承诺：此前已购买 ¥8 Windows 旧版离线长码的用户，现已免费自动解锁上述全平台基站 —— 直接在安卓、Docker NAS 或 Linux 中粘贴原激活码即可解锁，无需补差价！
+          老用户免费升级承诺：此前已购买 ¥8 Windows 旧版离线长码的用户，现已免费自动解锁上述全平台基站 —— 直接在 Mac 独立版、安卓、Docker NAS 或 Linux 中粘贴原激活码即可解锁，无需补差价！
         </div>
       </div>
 
@@ -1761,6 +1793,8 @@
       ASSET_BASE_URL: "https://dl.cyy1688.cn/remostation",
       ANDROID_APK_URL: "https://dl.cyy1688.cn/remostation/RemoRelay-android-universal.apk",
       ANDROID_APK_SHA256: "825094f86f008be192eb719ac2b5cf97adecf5bf52d3b62297ba545f26dd1690",
+      MACOS_DMG_URL: "https://dl.cyy1688.cn/remostation/RemoRelay-macos-universal.dmg",
+      MACOS_DMG_SHA256: "fbdee3fa6bb5682823efc91c66b200eccedc5255aef2f95734b11fc859b99700",
       WINDOWS_AMD64_URL: "https://dl.cyy1688.cn/remostation/RemoRelay-windows-amd64.exe",
       WINDOWS_ARM64_URL: "https://dl.cyy1688.cn/remostation/RemoRelay-windows-arm64.exe",
       AMD64_SHA256: "b590caa808adafb77913cbfc88606bb306102c5de653ca4b66360a461bf86dc3",
@@ -1782,6 +1816,7 @@
       UNIVERSAL_PRICE_ZH: "¥18",
       UNIVERSAL_PRICE_EN: "$2.99",
       PURCHASE_URL: "https://afdian.com/item/1535ac26f21611f1a20c52540083324c",
+      PURCHASE_URL_MAC: "https://afdian.com/item/bb972304f2e011f1a16552540083324c",
       PURCHASE_URL_WINDOWS: "https://afdian.com/item/29bc1dceef2311f1853c525400c8052f",
       PURCHASE_URL_ANDROID: "https://afdian.com/item/9395c21ef21511f1b84f52540083324c",
       PURCHASE_URL_LINUX: "https://afdian.com/item/f688ebb2f21511f193dc525400c8052f",
@@ -1822,7 +1857,7 @@
         cmpNewTag: "3.1 核心优势",
         cmpNew1: "自家宽带直达手机，不经公共机房压缩、清晰低延迟",
         cmpNew2: "5G 弱网下优先保住按键与游戏声音，减少花屏断流",
-        cmpNew3: "打开扫码即用免配路由，Mac / iPhone 免费内置 · 其余全平台一码通用",
+        cmpNew3: "打开扫码即用免配路由，Mac / Android / Windows / NAS / Linux 全形态支持（iPhone 与过审后 Mac 商店版免费内置）",
         v3Title: "每一处细节，都为顺手。",
         v3Sub: "现已全面拓展全形态家庭直连基站，家中任意闲置设备都能秒变专属中转节点。",
         bentoStandby: "可随时唤醒",
@@ -1835,8 +1870,8 @@
         meterRight: "自动记录实际消耗",
         b1Title: "一台主机，多种连法",
         b1Desc: "家里 Wi-Fi、外网直连与家庭基站收进同一张主机卡，点一下直接开玩。",
-        b2Title: "Mac / 旧 iPhone 直接内置",
-        b2Desc: "家里有 Mac 或备用 iPhone 无需额外折腾，App 内一键即可开启基站模式。",
+        b2Title: "Mac 独立版与苹果内置基站双选择",
+        b2Desc: "Mac 商店版因苹果审核受限可先下载官方公证的 Mac 独立基站，后续修复更新更快；也可等商店版过审后免费开启。",
         b4Title: "iPhone Duo 折叠屏适配",
         b4Desc: "展开大屏、合盖外屏与竖屏半折支架模式都能顺手开玩。",
         b3Title: "流量消耗清晰可见",
@@ -1848,35 +1883,43 @@
         p2DuoSub: "内外屏 · 半折支架模式",
         p2DuoTag: "折叠屏适配",
         p2Sub: "4K · HDR · 自由缩放窗口",
-        p3Sub: "4K · HDR · 120 帧桌面畅玩",
-        p3Tag: "内置免费基站",
+        p3Sub: "桌面畅玩 · 独立基站版现已开放",
+        p3Tag: "商店审核中 · 独立版可用",
         p4Sub: "4K · HDR · 客厅扫码即玩",
         p5Sub: "4K · HDR · 空间影院巨幕",
         p5Tag: "即将上线",
         platCta: "前往 App Store 免费下载试玩",
         dlKicker: "全形态家庭直连基站",
         dlTitle: "家中任意闲置设备，都能当基站",
-        dlSub: "先免费累计试用 30 分钟；非苹果独立基站可选单平台专用版（¥8，仅限对应平台最多绑定 5 台，不可跨平台混用）或全平台全家桶（¥18，支持 5 台任意跨平台混用，日常断网可用），Mac 与备用 iPhone/iPad 内置免费。",
+        dlSub: "所有独立基站均享 30 分钟累计免费试用；可选单平台专用版（¥8，仅限对应平台最多绑定 5 台，不可跨平台混用）或全平台全家桶（¥18，支持 5 台任意跨平台混用，日常断网可用）。Mac 商店版因审核受限可先用 Mac 独立基站（更新修复更快），也可等商店版过审后免费内置使用。",
         tabAndroid: "安卓手机 / 电视盒子",
         tabWindows: "Windows 电脑",
         tabDocker: "Docker / NAS",
         tabLinux: "Linux / 树莓派 / 软路由",
-        tabApple: "Mac / 旧 iPhone",
+        tabApple: "Mac 独立版 / 旧 iPhone",
         badgeTrial30: "30 分钟累计免费试用",
         badgeGreenPortable: "单文件绿色版",
         badgeWebUIPort: "局域网控制台 :49296",
         badgeAppleFree: "Apple 通用买断已包含，无需重复付费",
+        badgeAppleNotarized: "Apple 官方签名公证 · 更新修复更快",
         andPanelTitle: "RemoRelay Android 通用基站版（手机 · 平板 · 电视盒子）",
         andPanelSub: "一个安装包同时适配安卓手机、平板与 Android TV / 当贝 / 小米盒子 / 机顶盒，已内置 16 KB 页对齐与电视遥控器焦点导航。",
         dlAndroidBtn: "下载安卓通用 APK（v3.1.0）",
+        dlMacDmgBtn: "下载 Mac 独立基站 DMG（v3.1.0 通用版）",
         buyAndBtnPrefix: "获取 Android 专用激活码",
+        buyMacBtnPrefix: "获取 Mac 专用激活码",
         buyWinBtnPrefix: "获取 Windows 专用激活码",
         buyLinBtnPrefix: "获取 Linux / NAS 专用激活码",
         goUniversalPrefix: "全平台通用（可跨平台）",
+        buyMacCardPrefix: "Mac 独立基站专用（不可跨平台）",
         buyWinCardPrefix: "Windows 单平台专用（不可跨平台）",
         buyAndCardPrefix: "安卓 / 电视盒专用（不可跨平台）",
         buyLinCardPrefix: "Linux / Docker NAS 专用（不可跨平台）",
         goLicenseBtn: "获取全平台通用激活码（可跨平台混用）",
+        appleStoreWaitBtn: "前往 App Store（iOS / tvOS · 等 Mac 商店版）",
+        macS1: "打开 DMG 拖入「应用程序」",
+        macS2: "运行基站并用 iPhone 扫码绑定",
+        macS3: "出门 5G 选基站模式畅玩",
         andS1: "安装并允许前台通知",
         andS2: "开启基站并用 iPhone 扫码配对",
         andS3: "插电连 Wi-Fi 常驻家中使用",
@@ -1910,20 +1953,23 @@
         dlLinArm64: "ARM64（树莓派 / N1）",
         dlLinArmv7: "ARMv7（32 位盒子）",
         linuxFoldOpenWrtTitle: "OpenWrt / iStoreOS 软路由安装方式",
-        applePanelTitle: "Mac 内置基站 · 备用 iPhone / iPad 前台常驻基站",
-        applePanelSub: "Mac 端打开 App Store 版 RemoStation（3.0 起已内置）即可免费开启基站；备用旧 iPhone / iPad 前台常驻基站将随 3.1 过审上线（均包含在 Apple 通用买断中，无需购买额外激活码）。",
+        applePanelTitle: "Mac 独立直连基站版（已签名公证） · Mac / 旧 iPhone 商店内置版",
+        applePanelSub: "由于 Mac App Store 版仍在苹果审核队列中受限，我们已同步推出经过 Apple 官方 Developer ID 签名与公证的 Mac 独立基站安装包。独立版不经过商店漫长审核，后续问题修复与网络优化都会优先在这里更快推送；你也可以选择等待 Mac App Store 过审（包含在 Apple 通用买断中免费使用）。",
+        appleFoldMacDiffTitle: "Mac 独立基站版与 Mac App Store 版有什么区别？",
+        appleFoldMacDiffBody: "目前 Mac App Store 版本受限于苹果审核周期，功能迭代与网络兼容性修复难以第一时间送达。官网提供的 Mac 独立基站（RemoRelay.app）经过 Apple Developer ID 签名与公证、不卡审核且后续修复更新更快；因独立基站采用单独的授权与绑定体系，安装后需用手机重新扫码绑定一次，并提供 30 分钟累计免费试用（可选 ¥8 Mac 单平台专用码、¥18 全平台通用码或兼容早期 ¥8 离线长码）。如果您已有或更偏好纯商店生态，也可以耐心等待 Mac App Store 版过审。",
         appleFoldStandbyTitle: "备用 iPhone / iPad 当客厅基站的使用小技巧",
         appleFoldStandbyBody: "因 iOS 系统后台策略限制，备用 iPhone/iPad 需保持屏幕前台常驻：进入 RemoStation「设置 → 家庭直连基站 → 用这台 iPhone 当基站」并插上充电线，可打开内置的「极暗护眼息屏模式」防止 OLED 烧屏与发热。",
         licBadge: "仅限同平台使用 · 单平台专用 ¥8 / 全平台可混用 ¥18",
         licTitle: "单平台专用仅 ¥8（不可跨平台），全平台可混用 ¥18",
-        licDesc: "所有独立基站均提供 30 分钟累计免费试用（可先跑通外网 IPv6 与 5G 串流）。单平台专用码（¥8）仅限所选平台使用，不可跨平台激活（例如买了安卓码只能用于安卓手机/电视，无法激活 Windows 或 Linux/NAS）；全平台通用激活码（¥18）一码通吃以下所有非苹果基站并支持任意跨平台混用。首次激活需联网签发本机证书，日常断网可用，单码均支持最多同时绑定 5 台对应设备且支持一键解绑换机：",
+        licDesc: "所有独立基站均提供 30 分钟累计免费试用（可先跑通外网 IPv6 与 5G 串流）。单平台专用码（¥8）仅限所选平台使用，不可跨平台激活（例如买了 Mac 或安卓码仅限对应平台，无法激活 Windows 或 Linux/NAS）；全平台通用激活码（¥18）一码通吃以下全部独立基站并支持任意跨平台混用。首次激活需联网签发本机证书，日常断网可用，单码均支持最多同时绑定 5 台对应设备且支持一键解绑换机：",
+        perkMac: "Mac 独立基站",
         perkAnd: "安卓手机 / 平板",
         perkTv: "安卓电视 / 盒子",
         perkWin: "Windows 电脑",
         perkNas: "Docker / NAS",
         perkLin: "Linux / 树莓派 / 软路由",
         buyBtnPrefix: "获取全平台通用激活码（可跨平台混用）",
-        licLegacyUpgrade: "老用户免费升级承诺：此前已购买 ¥8 Windows 旧版离线长码的用户，现已免费自动解锁上述全平台基站 —— 直接在安卓、Docker NAS 或 Linux 中粘贴原激活码即可解锁，无需补差价！",
+        licLegacyUpgrade: "老用户免费升级承诺：此前已购买 ¥8 Windows 旧版离线长码的用户，现已免费自动解锁上述全平台基站 —— 直接在 Mac 独立版、安卓、Docker NAS 或 Linux 中粘贴原激活码即可解锁，无需补差价！",
         copyEmailBtn: "复制邮箱",
         foldHashSummary: "文件安全校验（SHA-256）",
         copyBtn: "复制",
@@ -1960,7 +2006,7 @@
         cmpNewTag: "3.1 Core Advantage",
         cmpNew1: "Direct home-to-phone connection — sharper picture & lower latency",
         cmpNew2: "Built-in protection keeps controls and game audio smooth on 5G",
-        cmpNew3: "Scan once to pair — built free into Mac & spare iPhone · One universal key for all other devices",
+        cmpNew3: "Scan once to pair — Standalone Base Stations for Mac, Android, Windows, NAS & Linux (plus built-in free with App Store edition)",
         v3Title: "Every Detail Built for Comfort.",
         v3Sub: "Expanded in RemoStation 3.1 so virtually any spare device at home can become your private Base Station.",
         bentoStandby: "Ready to Wake",
@@ -1973,8 +2019,8 @@
         meterRight: "Auto-tracked usage",
         b1Title: "One Console, Every Path",
         b1Desc: "Home Wi-Fi, internet direct, and Base Station neatly in one card — pick and play.",
-        b2Title: "Built Into Mac & Spare iPhone",
-        b2Desc: "Have a Mac or spare iPhone at home? Enable Base Station mode right inside the Apple app for free.",
+        b2Title: "Mac Standalone & App Store Editions",
+        b2Desc: "While the Mac App Store version is held up in review, download the Apple-notarized Standalone Mac Base Station now for faster updates — or wait for the App Store release.",
         b4Title: "Built for iPhone Duo",
         b4Desc: "Play smoothly on the full inner display, outer screen, or half-folded stand mode.",
         b3Title: "Clear Cellular Data Stats",
@@ -1986,35 +2032,43 @@
         p2DuoSub: "Inner, outer & stand mode",
         p2DuoTag: "Foldable Ready",
         p2Sub: "4K · HDR · Resizable UI",
-        p3Sub: "4K · HDR · 120fps desktop",
-        p3Tag: "Built-in Free Station",
+        p3Sub: "Desktop play · Standalone Station ready now",
+        p3Tag: "In App Review · Standalone Ready",
         p4Sub: "4K · HDR · Instant QR TV",
         p5Sub: "4K · HDR · Spatial cinema",
         p5Tag: "Coming Soon",
         platCta: "Download Free on the App Store",
         dlKicker: "Multi-Platform Base Station",
         dlTitle: "Turn Any Spare Device Into Your Base Station",
-        dlSub: "Every standalone station includes a cumulative 30-minute free trial. Choose a platform-locked single key ($1.99, up to 5 devices on that platform only) or the Universal Bundle ($2.99, mix up to 5 devices across all platforms, offline-capable); Mac (3.0+) & spare iPhone/iPad (coming in 3.1) are included free.",
+        dlSub: "Every standalone station includes a cumulative 30-minute free trial. Choose a platform-locked single key ($1.99, up to 5 devices on that platform only) or the Universal Bundle ($2.99, mix up to 5 devices across all platforms, offline-capable). While Mac App Store is held up in review, grab the Mac Standalone Base Station for faster fixes — or wait for the App Store edition.",
         tabAndroid: "Android Phone / TV Box",
         tabWindows: "Windows PC",
         tabDocker: "Docker / NAS",
         tabLinux: "Linux / Pi / Router",
-        tabApple: "Mac / Spare iPhone",
+        tabApple: "Mac Standalone / iPhone",
         badgeTrial30: "30-min Cumulative Free Trial",
         badgeGreenPortable: "Single Portable EXE",
         badgeWebUIPort: "LAN Web Console :49296",
         badgeAppleFree: "Included Free in Apple Universal Purchase",
+        badgeAppleNotarized: "Apple Signed & Notarized · Faster Fixes",
         andPanelTitle: "RemoRelay for Android (Phone · Tablet · Android TV)",
         andPanelSub: "One universal APK built for Android phones, tablets, and TV boxes with 16 KB page-aligned native libs and full TV remote D-Pad focus support.",
         dlAndroidBtn: "Download Universal APK (v3.1.0)",
+        dlMacDmgBtn: "Download Mac Standalone DMG (v3.1.0 Universal)",
         buyAndBtnPrefix: "Android-Only Key",
+        buyMacBtnPrefix: "Mac-Only Key",
         buyWinBtnPrefix: "Windows-Only Key",
         buyLinBtnPrefix: "Linux / NAS-Only Key",
         goUniversalPrefix: "Universal Bundle (Cross-Platform)",
+        buyMacCardPrefix: "Mac Standalone Only (No Cross-Platform)",
         buyWinCardPrefix: "Windows Only (No Cross-Platform)",
         buyAndCardPrefix: "Android / TV Only (No Cross-Platform)",
         buyLinCardPrefix: "Linux / Docker NAS Only (No Cross-Platform)",
         goLicenseBtn: "Get Universal Bundle (Cross-Platform)",
+        appleStoreWaitBtn: "App Store (iOS / tvOS · Wait for Mac Store)",
+        macS1: "Open DMG & drag to Applications",
+        macS2: "Launch & scan QR from iPhone",
+        macS3: "Pick Base Station away from home",
         andS1: "Install & allow notification",
         andS2: "Start service & scan QR",
         andS3: "Keep plugged in on Wi-Fi",
@@ -2048,20 +2102,23 @@
         dlLinArm64: "ARM64 (Raspberry Pi)",
         dlLinArmv7: "ARMv7 (32-bit)",
         linuxFoldOpenWrtTitle: "OpenWrt / iStoreOS router installation",
-        applePanelTitle: "Mac Built-in Station & Spare iPhone / iPad Standby Mode",
-        applePanelSub: "Enable Base Station free inside RemoStation on Mac (available in 3.0+); spare iPhone/iPad standby station arrives with 3.1 on the App Store — both included free with your Apple Universal Purchase.",
+        applePanelTitle: "Mac Standalone Base Station (Notarized) & App Store Edition",
+        applePanelSub: "Because the Mac App Store release is held up in Apple review, we released an Apple Developer ID signed & notarized Standalone Mac Base Station DMG. Future bug fixes and network improvements ship here much faster without review delays — or you may wait for the App Store edition (included free with Apple Universal Purchase).",
+        appleFoldMacDiffTitle: "Standalone Mac Base Station vs Mac App Store Edition",
+        appleFoldMacDiffBody: "With the Mac App Store edition delayed by review bottlenecks, the signed & notarized Standalone DMG (RemoRelay.app) receives fixes and network compatibility updates much faster. Because it uses a standalone licensing system, you will scan its QR code once from your phone to pair, and enjoy a 30-minute cumulative free trial (unlock with a $1.99 Mac-only key, $2.99 Universal Bundle, or legacy $1.99 key) — or wait for the App Store release if you prefer pure Store distribution.",
         appleFoldStandbyTitle: "Tips for Spare iPhone / iPad Standby Station",
         appleFoldStandbyBody: "Because iOS restricts background sockets, keep RemoStation open on screen in Settings -> Home Base Station -> Use This iPhone as Base Station, plug in power, and enable Dim Screen to protect OLED displays.",
         licBadge: "Platform-Locked $1.99 / Cross-Platform Universal $2.99",
         licTitle: "Single-Platform $1.99 (Platform-Locked) · Universal $2.99",
-        licDesc: "Test freely for 30 cumulative minutes first. Single-platform keys ($1.99) are strictly locked to that platform and cannot be used cross-platform (e.g., an Android key cannot activate Windows or Linux/NAS). The Universal Bundle ($2.99) mixes freely across all non-Apple platforms below. Exchanges once online for a device certificate (usable offline daily), up to 5 devices with one-click unbind:",
+        licDesc: "Test freely for 30 cumulative minutes first. Single-platform keys ($1.99) are strictly locked to that platform and cannot be used cross-platform (e.g., a Mac or Android key cannot activate Windows or Linux/NAS). The Universal Bundle ($2.99) mixes freely across all standalone platforms below. Exchanges once online for a device certificate (usable offline daily), up to 5 devices with one-click unbind:",
+        perkMac: "Mac Standalone",
         perkAnd: "Android Phone / Tablet",
         perkTv: "Android TV / Box",
         perkWin: "Windows PC",
         perkNas: "Docker / NAS",
         perkLin: "Linux / Pi / OpenWrt",
         buyBtnPrefix: "Get Universal Bundle (Cross-Platform)",
-        licLegacyUpgrade: "Free Upgrade for Legacy ¥8 Windows Key Holders: Existing Windows license keys automatically unlock Android, Docker NAS, Linux, and OpenWrt at no extra charge!",
+        licLegacyUpgrade: "Free Upgrade for Legacy ¥8 Windows Key Holders: Existing Windows license keys automatically unlock Mac Standalone, Android, Docker NAS, Linux, and OpenWrt at no extra charge!",
         copyEmailBtn: "Copy Email",
         foldHashSummary: "Verify File Integrity (SHA-256)",
         copyBtn: "Copy",
@@ -2109,10 +2166,16 @@
       }
     }
 
+    const normalizeHashPlatform = (rawHash) => {
+      const h = (rawHash || "").replace(/^#/, "").toLowerCase();
+      if (h === "mac" || h === "macos") return "apple";
+      return PLATFORMS.includes(h) ? h : "";
+    };
+
     function detectDefaultPlatform() {
-      const hash = (window.location.hash || "").replace(/^#/, "").toLowerCase();
-      if (PLATFORMS.includes(hash)) {
-        return { plat: hash, fromHash: true };
+      const mapped = normalizeHashPlatform(window.location.hash);
+      if (mapped) {
+        return { plat: mapped, fromHash: true };
       }
       const ua = (navigator.userAgent || "").toLowerCase();
       if (ua.includes("android")) return { plat: "android", fromHash: false };
@@ -2127,6 +2190,9 @@
     function applyConfig() {
       $("dlAndroidApkBtn").href = CONFIG.ANDROID_APK_URL;
       $("hashAndroidText").textContent = `APK SHA-256: ${CONFIG.ANDROID_APK_SHA256}`;
+
+      $("dlMacDmgBtn").href = CONFIG.MACOS_DMG_URL;
+      $("hashMacDmgText").textContent = `macOS Universal DMG SHA-256: ${CONFIG.MACOS_DMG_SHA256}`;
 
       $("dlAmd64Btn").href = CONFIG.WINDOWS_AMD64_URL;
       $("dlArm64Btn").href = CONFIG.WINDOWS_ARM64_URL;
@@ -2181,6 +2247,8 @@
         }
       };
       wirePurchaseBtn("purchaseBtn", CONFIG.PURCHASE_URL);
+      wirePurchaseBtn("buyMacBtn", CONFIG.PURCHASE_URL_MAC);
+      wirePurchaseBtn("buyMacCardBtn", CONFIG.PURCHASE_URL_MAC);
       wirePurchaseBtn("buyWindowsBtn", CONFIG.PURCHASE_URL_WINDOWS);
       wirePurchaseBtn("buyWinCardBtn", CONFIG.PURCHASE_URL_WINDOWS);
       wirePurchaseBtn("buyAndroidBtn", CONFIG.PURCHASE_URL_ANDROID);
@@ -2204,10 +2272,12 @@
       const singlePrice = lang === "en-US" ? CONFIG.SINGLE_PRICE_EN : CONFIG.SINGLE_PRICE_ZH;
       const uniPrice = lang === "en-US" ? CONFIG.UNIVERSAL_PRICE_EN : CONFIG.UNIVERSAL_PRICE_ZH;
       $("purchaseBtn").textContent = `${dict.buyBtnPrefix} · ${uniPrice}`;
+      $("buyMacBtn").textContent = `${dict.buyMacBtnPrefix} · ${singlePrice}`;
       $("buyAndroidBtn").textContent = `${dict.buyAndBtnPrefix} · ${singlePrice}`;
       $("buyWindowsBtn").textContent = `${dict.buyWinBtnPrefix} · ${singlePrice}`;
       $("buyDockerBtn").textContent = `${dict.buyLinBtnPrefix} · ${singlePrice}`;
       $("buyLinuxBtn").textContent = `${dict.buyLinBtnPrefix} · ${singlePrice}`;
+      $("buyMacCardBtn").textContent = `${dict.buyMacCardPrefix} · ${singlePrice}`;
       $("buyWinCardBtn").textContent = `${dict.buyWinCardPrefix} · ${singlePrice}`;
       $("buyAndCardBtn").textContent = `${dict.buyAndCardPrefix} · ${singlePrice}`;
       $("buyLinCardBtn").textContent = `${dict.buyLinCardPrefix} · ${singlePrice}`;
@@ -2229,10 +2299,11 @@
     }
 
     window.addEventListener("hashchange", () => {
-      const hash = (window.location.hash || "").replace(/^#/, "").toLowerCase();
-      if (PLATFORMS.includes(hash)) {
-        activatePlatformTab(hash, false);
-        const anchor = $(hash);
+      const mapped = normalizeHashPlatform(window.location.hash);
+      if (mapped) {
+        activatePlatformTab(mapped, false);
+        const rawHash = (window.location.hash || "").replace(/^#/, "").toLowerCase();
+        const anchor = $(rawHash) || $(mapped);
         if (anchor) anchor.scrollIntoView({ behavior: "smooth" });
       }
     });
@@ -2241,6 +2312,8 @@
       applyLanguage(currentLang === "zh-CN" ? "en-US" : "zh-CN");
     };
     $("copyAndroidHashBtn").onclick = () => copyText(CONFIG.ANDROID_APK_SHA256);
+    $("copyMacDmgHashBtn").onclick = () => copyText(CONFIG.MACOS_DMG_SHA256);
+    $("copyMacVerifyCmdBtn").onclick = () => copyText("shasum -a 256 RemoRelay-macos-universal.dmg");
     $("copyAmd64HashBtn").onclick = () => copyText(CONFIG.AMD64_SHA256);
     $("copyArm64HashBtn").onclick = () => copyText(CONFIG.ARM64_SHA256);
     $("copyVerifyCmdBtn").onclick = () => copyText("certutil -hashfile RemoRelay-windows-amd64.exe SHA256");
