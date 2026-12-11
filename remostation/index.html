@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>RemoStation 3.1 — 出门玩 PS5，像在家一样稳 · 全形态家庭直连基站</title>
-  <meta name="description" content="RemoStation 3.1 全新带来多形态「家庭直连基站」：支持 Mac、备用 iPhone/iPad 内置基站，以及安卓手机/电视盒子、Windows、Docker NAS、Linux/树莓派/软路由独立基站；出门 5G 玩 PS5 依然清晰流畅。" />
+  <title>RemoStation — Apple 全平台游戏主机超清串流与家庭直连</title>
+  <meta name="description" content="RemoStation 是一款面向 iPhone、iPad 与 Apple TV 的原生游戏主机远程串流客户端，支持 4K 超分、HDR、120 帧与内置家庭直连基站。" />
   <link rel="icon" type="image/png" href="./logo.png" />
   <style>
     :root {
@@ -654,12 +654,12 @@
       color: var(--secondary);
     }
 
-    /* Chapter 4: Precision 6-Device Apple Lineup */
+    /* Chapter 4: Precision 4-Device Apple Lineup */
     .devices-grid {
-      max-width: 920px;
+      max-width: 980px;
       margin: 0 auto 44px;
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-columns: repeat(4, minmax(0, 1fr));
       gap: 18px;
     }
 
@@ -728,7 +728,7 @@
 
     .centered-cta { text-align: center; }
 
-    /* Chapter 5: Windows Base Station Download */
+    /* Chapter 5: Apple Built-in Home Relay Setup Guide */
     .download-section {
       border-top: 1px solid rgba(255, 255, 255, 0.08);
       padding: 92px 0 68px;
@@ -1130,6 +1130,10 @@
       box-shadow: 0 10px 28px rgba(0, 0, 0, 0.5);
     }
 
+    @media (max-width: 860px) {
+      .devices-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+    }
+
     @media (max-width: 720px) {
       .chapter { padding: 66px 0; }
       .hero { padding: 54px 0 48px; }
@@ -1157,44 +1161,44 @@
       </a>
 
       <nav class="nav-right" aria-label="Primary">
-        <a class="nav-link" href="#station" data-i18n="navStation">家庭基站</a>
-        <a class="nav-link hide-xs" href="#platforms" data-i18n="navPlatforms">全平台</a>
-        <a class="nav-link" href="#download" data-i18n="navDownload">下载</a>
+        <a class="nav-link" href="#station" data-i18n="navStation">家庭直连</a>
+        <a class="nav-link hide-xs" href="#platforms" data-i18n="navPlatforms">Apple 全平台</a>
+        <a class="nav-link" href="#guide" data-i18n="navGuide">使用说明</a>
         <button id="langToggleBtn" class="lang-btn" type="button">English</button>
       </nav>
     </div>
   </header>
 
   <main class="container">
-    <!-- 1. Hero: RemoStation 3.1 全形态家庭直连基站 + Studio 3D Hardware Visual -->
+    <!-- 1. Hero: RemoStation Apple-Only Streaming & Built-in Home Relay -->
     <section id="station" class="hero">
       <div class="kicker kicker-pill">
         <span class="dot-pulse" aria-hidden="true"></span>
-        <span data-i18n="heroBadge">RemoStation 3.1 · 全形态家庭直连基站</span>
+        <span data-i18n="heroBadge">RemoStation · Apple 生态原生串流与家庭直连</span>
       </div>
 
       <h1 class="hero-title">
-        <span data-i18n="heroLine1">出门玩 PS5，</span><br />
+        <span data-i18n="heroLine1">出门玩家里主机，</span><br />
         <span data-i18n="heroLine2">像在家一样稳。</span>
       </h1>
 
       <p class="hero-sub" data-i18n="heroSub">
-        家里放一台 Mac、旧 iPhone、安卓手机/电视盒子、Windows、群晖/威联通 NAS 或树莓派当专属基站，不折腾路由、不租云机，出门 5G 也流畅。
+        原生覆盖 iPhone、iPad 与 Apple TV。用家里的闲置 iPhone 或 iPad 一键开启内置「家庭直连」，无需公网 IP、无需折腾路由器，出门 5G 同样清晰跟手。
       </p>
 
       <div class="hero-ctas">
-        <a class="btn-primary" href="#download" data-i18n="ctaWin">选择并部署家庭基站</a>
-        <a id="heroAppStoreBtn" class="btn-glass" href="https://apps.apple.com/cn/app/id6815065951" target="_blank" rel="noopener noreferrer" data-i18n="ctaApple" data-app-store-link>App Store 下载</a>
+        <a id="heroAppStoreBtn" class="btn-primary" href="https://apps.apple.com/cn/app/id6815065951" target="_blank" rel="noopener noreferrer" data-i18n="ctaApple" data-app-store-link>前往 App Store 下载</a>
+        <a class="btn-glass" href="#guide" data-i18n="ctaGuide">查看使用说明</a>
       </div>
 
       <div class="hero-media-wrap">
-        <img class="hero-img" src="./assets/hero-station.jpg" alt="RemoStation 3.0 Home Base Station" />
+        <img class="hero-img" src="./assets/hero-station.jpg" alt="RemoStation Home Base Station" />
       </div>
 
       <div class="hero-metrics">
         <div class="metric-cell">
           <div class="metric-title" data-i18n="hm1Title">家中稳接完整画质</div>
-          <div class="metric-sub" data-i18n="hm1Sub">专属基站就驻守在 PS5 身旁</div>
+          <div class="metric-sub" data-i18n="hm1Sub">内置家庭直连驻守在主机身旁</div>
         </div>
         <div class="metric-cell">
           <div class="metric-title" data-i18n="hm2Title">5G / 弱网流畅护航</div>
@@ -1202,7 +1206,7 @@
         </div>
         <div class="metric-cell">
           <div class="metric-title" data-i18n="hm3Title">4K · HDR · 最高 120 帧</div>
-          <div class="metric-sub" data-i18n="hm3Sub">清晰细腻 · 告别公共中转压缩</div>
+          <div class="metric-sub" data-i18n="hm3Sub">MetalFX 超分 · 告别公共中转压缩</div>
         </div>
       </div>
     </section>
@@ -1212,7 +1216,7 @@
       <div class="chapter-head">
         <span class="kicker" data-i18n="cmpKicker">对比其他外网方案</span>
         <h2 class="chapter-title" data-i18n="cmpTitle">告别绕路与花屏。</h2>
-        <p class="chapter-sub" data-i18n="cmpSub">同样在外面玩 PS5，家庭基站从家里就先把体验稳住。</p>
+        <p class="chapter-sub" data-i18n="cmpSub">同样在外面玩家里主机，内置家庭直连从家里就先把体验稳住。</p>
       </div>
 
       <div class="compare-pair">
@@ -1245,15 +1249,15 @@
 
         <article class="obsidian-surface is-accent compare-box">
           <div class="compare-head">
-            <span class="compare-name" data-i18n="cmpNewTitle">RemoStation 3.1 家庭直连基站</span>
-            <span class="pill-ok" data-i18n="cmpNewTag">3.1 核心优势</span>
+            <span class="compare-name" data-i18n="cmpNewTitle">RemoStation 内置家庭直连</span>
+            <span class="pill-ok" data-i18n="cmpNewTag">核心优势</span>
           </div>
           <div class="compare-rows">
             <div class="cmp-row">
               <span class="cmp-icon yes" aria-hidden="true">
                 <svg viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 8.5l3 3 6-6.5"/></svg>
               </span>
-              <span data-i18n="cmpNew1">自家宽带直达手机，不经公共机房压缩、清晰低延迟</span>
+              <span data-i18n="cmpNew1">自家宽带端到端加密直达设备，不经公共机房压缩</span>
             </div>
             <div class="cmp-row">
               <span class="cmp-icon yes" aria-hidden="true">
@@ -1265,19 +1269,19 @@
               <span class="cmp-icon yes" aria-hidden="true">
                 <svg viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 8.5l3 3 6-6.5"/></svg>
               </span>
-              <span data-i18n="cmpNew3">打开扫码即用免配路由，Mac / Android / Windows / NAS / Linux 全形态支持（iPhone 与过审后 Mac 商店版免费内置）</span>
+              <span data-i18n="cmpNew3">闲置 iPhone / iPad 内置开启，同一 Apple 账号自动同步配对</span>
             </div>
           </div>
         </article>
       </div>
     </section>
 
-    <!-- 3. RemoStation 3.1 Highlights (Studio Visual Bento + Real UI Cards) -->
+    <!-- 3. RemoStation Highlights -->
     <section id="v3" class="chapter">
       <div class="chapter-head">
-        <span class="kicker">RemoStation 3.1</span>
+        <span class="kicker">RemoStation</span>
         <h2 class="chapter-title" data-i18n="v3Title">每一处细节，都为顺手。</h2>
-        <p class="chapter-sub" data-i18n="v3Sub">现已全面拓展全形态家庭直连基站，家中任意闲置设备都能秒变专属中转节点。</p>
+        <p class="chapter-sub" data-i18n="v3Sub">从画质、震动反馈到多路线管理，专为 Apple 生态深度打磨。</p>
       </div>
 
       <div class="bento-grid">
@@ -1288,7 +1292,7 @@
               <div class="mock-console-head">
                 <span class="mock-console-title">
                   <img class="mock-mini-logo" src="./logo.png" alt="" />
-                  <span>PS5 Pro</span>
+                  <span>Home Console</span>
                 </span>
                 <span class="route-status" data-i18n="bentoStandby">可随时唤醒</span>
               </div>
@@ -1315,18 +1319,45 @@
           </div>
           <div class="bento-copy">
             <h3 data-i18n="b1Title">一台主机，多种连法</h3>
-            <p data-i18n="b1Desc">家里 Wi-Fi、外网直连与家庭基站收进同一张主机卡，点一下直接开玩。</p>
+            <p data-i18n="b1Desc">家里 Wi-Fi、外网直连与家庭直连收进同一张主机卡，点一下直接开玩。</p>
           </div>
         </article>
 
-        <!-- Bento 2: Studio 3D Render - Mac Base Station -->
+        <!-- Bento 2: Real SwiftUI-Style Standby Base Station Card -->
         <article class="obsidian-surface bento-card">
-          <div class="bento-photo-box">
-            <img class="bento-photo" src="./assets/mac-station.jpg" alt="RemoStation for Mac Base Station" />
+          <div class="bento-ui-stage">
+            <div class="mock-console" aria-hidden="true">
+              <div class="mock-console-head">
+                <span class="mock-console-title">
+                  <img class="mock-mini-logo" src="./logo.png" alt="" />
+                  <span data-i18n="standbyCardTitle">客厅备用 iPhone</span>
+                </span>
+                <span class="route-status" data-i18n="standbyCardLive">基站运行中</span>
+              </div>
+              <div class="mock-routes">
+                <div class="mock-route is-selected">
+                  <span class="mock-route-left">
+                    <span class="radio-dot">
+                      <svg viewBox="0 0 12 12" width="8" height="8" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.2l2.3 2.3 4.7-4.8"/></svg>
+                    </span>
+                    <span data-i18n="standbyRow1">挂机基站模式</span>
+                  </span>
+                  <span class="route-status" data-i18n="standbyRow1Val">已开启</span>
+                </div>
+                <div class="mock-route">
+                  <span class="mock-route-left"><span class="radio-dot"></span><span data-i18n="standbyRow2">极暗护眼息屏</span></span>
+                  <span data-i18n="standbyRow2Val">防烧屏</span>
+                </div>
+                <div class="mock-route">
+                  <span class="mock-route-left"><span class="radio-dot"></span><span data-i18n="standbyRow3">iCloud 钥匙串</span></span>
+                  <span class="route-status" data-i18n="standbyRow3Val">自动同步</span>
+                </div>
+              </div>
+            </div>
           </div>
           <div class="bento-copy">
-            <h3 data-i18n="b2Title">Mac 独立版与苹果内置基站双选择</h3>
-            <p data-i18n="b2Desc">Mac 商店版因审核受限，可先下载 Mac 独立基站版本，后续问题修复更新更快；也可等商店版过审后免费开启。</p>
+            <h3 data-i18n="b2Title">闲置 iPhone / iPad 内置基站</h3>
+            <p data-i18n="b2Desc">在闲置 iPhone 或 iPad 的 RemoStation 中一键进入挂机基站模式，支持极暗护眼息屏与 iCloud 自动同步配对。</p>
           </div>
         </article>
 
@@ -1360,18 +1391,18 @@
           </div>
           <div class="bento-copy">
             <h3 data-i18n="b3Title">流量消耗清晰可见</h3>
-            <p data-i18n="b3Desc">出门用流量玩完一局，游玩记录直接展示当次实际流量消耗。</p>
+            <p data-i18n="b3Desc">出门用流量玩完一局，游玩记录直接展示当次与月度实际流量消耗。</p>
           </div>
         </article>
       </div>
     </section>
 
-    <!-- 4. Precision 6-Device Apple Lineup -->
+    <!-- 4. Precision 4-Device Apple Lineup -->
     <section id="platforms" class="chapter">
       <div class="chapter-head">
-        <span class="kicker" data-i18n="platKicker">苹果串流游玩客户端（App Store）</span>
-        <h2 class="chapter-title" data-i18n="platTitle">一个 App，全系苹果设备通用。</h2>
-        <p class="chapter-sub" data-i18n="platSub">免费下载试玩 · App Store 一次性买断 ¥18（非订阅）· 同一 Apple 账号多设备通用。仅通过 App Store 内购解锁，不使用外部激活码。</p>
+        <span class="kicker" data-i18n="platKicker">Apple 串流客户端（App Store）</span>
+        <h2 class="chapter-title" data-i18n="platTitle">一个 App，多台苹果设备通用。</h2>
+        <p class="chapter-sub" data-i18n="platSub">免费下载试玩 · App Store 一次性内购买断（无订阅、无自动续费）· 同一 Apple 账号多设备通用。</p>
       </div>
 
       <div class="devices-grid">
@@ -1384,7 +1415,7 @@
             </svg>
           </div>
           <div class="device-name">iPhone</div>
-          <div class="device-desc" data-i18n="p1Sub">4K · HDR · 最高 120 帧 · 可当备用基站</div>
+          <div class="device-desc" data-i18n="p1Sub">4K · HDR · 最高 120 帧 · 支持挂机基站</div>
         </div>
 
         <!-- 2. iPhone Duo -->
@@ -1410,24 +1441,10 @@
             </svg>
           </div>
           <div class="device-name">iPad</div>
-          <div class="device-desc" data-i18n="p2Sub">4K · HDR · 自由缩放窗口</div>
+          <div class="device-desc" data-i18n="p2Sub">4K · HDR · 自由缩放窗口 · 支持挂机基站</div>
         </div>
 
-        <!-- 4. Mac -->
-        <div class="obsidian-surface is-accent device-card">
-          <div class="device-medallion" aria-hidden="true">
-            <svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="5" y="6.5" width="22" height="15" rx="2.2" />
-              <path d="M2.5 24.5h27" stroke-width="1.8" />
-              <path d="M13 21.5h6" stroke-width="1.3" opacity="0.6" />
-            </svg>
-          </div>
-          <div class="device-name">Mac</div>
-          <div class="device-desc" data-i18n="p3Sub">桌面畅玩 · 独立基站版现已开放</div>
-          <span class="device-tag" data-i18n="p3Tag">商店审核中 · 独立版可用</span>
-        </div>
-
-        <!-- 5. Apple TV -->
+        <!-- 4. Apple TV -->
         <div class="obsidian-surface device-card">
           <div class="device-medallion" aria-hidden="true">
             <svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
@@ -1439,361 +1456,71 @@
           <div class="device-name">Apple TV</div>
           <div class="device-desc" data-i18n="p4Sub">4K · HDR · 客厅扫码即玩</div>
         </div>
-
-        <!-- 6. Vision Pro -->
-        <div class="obsidian-surface device-card">
-          <div class="device-medallion" aria-hidden="true">
-            <svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M4.5 14.2c0-3.2 4.5-4.7 11.5-4.7s11.5 1.5 11.5 4.7v3.4c0 3.5-3.4 4.9-6.6 3.5-1.9-.9-3.1-2-4.9-2s-3 1.1-4.9 2c-3.2 1.4-6.6 0-6.6-3.5v-3.4Z" />
-            </svg>
-          </div>
-          <div class="device-name">Vision Pro</div>
-          <div class="device-desc" data-i18n="p5Sub">4K · HDR · 空间影院巨幕</div>
-          <span class="device-tag is-soon" data-i18n="p5Tag">即将上线</span>
-        </div>
       </div>
 
       <div class="centered-cta">
-        <a id="platAppStoreBtn" class="btn-primary" href="https://apps.apple.com/cn/app/id6815065951" target="_blank" rel="noopener noreferrer" data-i18n="platCta" data-app-store-link>前往 App Store 免费下载试玩（内购买断 ¥18）</a>
+        <a id="platAppStoreBtn" class="btn-primary" href="https://apps.apple.com/cn/app/id6815065951" target="_blank" rel="noopener noreferrer" data-i18n="platCta" data-app-store-link>前往 App Store 免费下载试玩</a>
       </div>
     </section>
 
-    <!-- 5. Multi-Platform Base Station Download Center & Universal Key -->
-    <section id="download" class="download-section">
-      <div class="hash-anchor-group" aria-hidden="true">
-        <span id="android" class="hash-anchor"></span>
-        <span id="windows" class="hash-anchor"></span>
-        <span id="docker" class="hash-anchor"></span>
-        <span id="linux" class="hash-anchor"></span>
-        <span id="apple" class="hash-anchor"></span>
-        <span id="mac" class="hash-anchor"></span>
-        <span id="macos" class="hash-anchor"></span>
-      </div>
-
+    <!-- 5. Apple Built-in Home Relay Guide & Support -->
+    <section id="guide" class="download-section">
       <div class="chapter-head" style="margin-bottom: 24px;">
-        <span class="kicker" data-i18n="dlKicker">独立家庭直连基站（RemoRelay · 仅中转用）</span>
-        <h2 class="chapter-title" data-i18n="dlTitle">家中任意闲置设备，都能当基站</h2>
-        <p class="chapter-sub" data-i18n="dlSub">注意：下方软件均为放家里挂机用的中转基站（RemoRelay），不是用来看画面玩游戏的安卓 / Windows 游玩客户端（游玩端目前仅支持上方 Apple App Store 版）。所有独立基站均享 30 分钟累计免费试用，可按需购买单平台基站码（¥8）或多平台基站通用码（¥18）。Mac 商店版因审核受限可先用 Mac 独立基站，也可等商店版过审后免费内置使用。</p>
+        <span class="kicker" data-i18n="guideKicker">使用说明与帮助</span>
+        <h2 class="chapter-title" data-i18n="guideTitle">两分钟开启 Apple 内置家庭直连</h2>
+        <p class="chapter-sub" data-i18n="guideSub">无需安装额外软件，直接使用同一 Apple 账号下的闲置 iPhone 或 iPad 即可开启家庭直连基站。</p>
       </div>
 
-      <div class="platform-tabs" role="tablist" aria-label="Base Station Platforms">
-        <button id="tab-android" class="plat-tab" type="button" role="tab" aria-selected="true" data-plat-tab="android" data-i18n="tabAndroid">安卓手机 / 电视盒子</button>
-        <button id="tab-windows" class="plat-tab" type="button" role="tab" aria-selected="false" data-plat-tab="windows" data-i18n="tabWindows">Windows 电脑</button>
-        <button id="tab-docker" class="plat-tab" type="button" role="tab" aria-selected="false" data-plat-tab="docker" data-i18n="tabDocker">Docker / NAS</button>
-        <button id="tab-linux" class="plat-tab" type="button" role="tab" aria-selected="false" data-plat-tab="linux" data-i18n="tabLinux">Linux / 树莓派 / 软路由</button>
-        <button id="tab-apple" class="plat-tab" type="button" role="tab" aria-selected="false" data-plat-tab="apple" data-i18n="tabApple">Mac 独立版 / 旧 iPhone</button>
-      </div>
-
-      <!-- Panel 1: Android Phone + TV Box Universal APK -->
-      <div id="panel-android" class="obsidian-surface dl-panel" role="tabpanel" data-plat-panel="android">
-        <h3 class="dl-panel-title" data-i18n="andPanelTitle">RemoRelay Android 通用基站版（手机 · 平板 · 电视盒子）</h3>
-        <p class="dl-panel-sub" data-i18n="andPanelSub">一个安装包同时适配安卓手机、平板与 Android TV / 当贝 / 小米盒子 / 机顶盒，已内置 16 KB 页对齐与电视遥控器焦点导航。</p>
+      <div class="obsidian-surface dl-panel">
+        <h3 class="dl-panel-title" data-i18n="applePanelTitle">闲置 iPhone / iPad 内置家庭直连</h3>
+        <p class="dl-panel-sub" data-i18n="applePanelSub">将家里的闲置 iPhone 或 iPad 接入与游戏主机相同的家庭网络，打开 RemoStation 内的「家庭直连」开关，即可自动通过 iCloud 钥匙串同步到外出使用的 Apple 设备。</p>
         <div class="plat-badges">
-          <span class="plat-badge">Android 7.0+</span>
-          <span class="plat-badge">ARM64 / ARMv7 / x86_64</span>
-          <span class="plat-badge" data-i18n="badgeTrial30">30 分钟累计免费试用</span>
+          <span class="plat-badge">iPhone · iPad · Apple TV</span>
+          <span class="plat-badge" data-i18n="badgeAppleFree">Apple 通用购买内免费包含</span>
+          <span class="plat-badge" data-i18n="badgeE2EE">端到端加密 · 零自有服务器</span>
         </div>
         <div class="dl-actions">
-          <a id="dlAndroidApkBtn" class="btn-primary" href="#" data-i18n="dlAndroidBtn">下载安卓通用 APK（v3.1.4）</a>
-          <a id="buyAndroidBtn" class="btn-emerald" href="#universal-license" data-i18n="buyAndBtn">获取 Android 基站专用码 · ¥8</a>
-          <a class="btn-glass" href="#universal-license" data-i18n="goUniversalBtn">多平台基站通用码 · ¥18</a>
+          <a id="guideAppStoreBtn" class="btn-primary" href="https://apps.apple.com/cn/app/id6815065951" target="_blank" rel="noopener noreferrer" data-i18n="ctaApple" data-app-store-link>前往 App Store 下载</a>
+          <a id="guideMailBtn" class="btn-glass" href="mailto:578853210@qq.com?subject=RemoStation%20%E4%BD%BF%E7%94%A8%E5%8F%8D%E9%A6%88" data-i18n="contactBtn">联系开发者</a>
         </div>
         <div class="mini-steps">
-          <span class="mini-step"><span class="step-dot">1</span><span data-i18n="andS1">安装并允许前台通知</span></span>
-          <span class="mini-step"><span class="step-dot">2</span><span data-i18n="andS2">开启基站并用 iPhone 扫码配对</span></span>
-          <span class="mini-step"><span class="step-dot">3</span><span data-i18n="andS3">插电连 Wi-Fi 常驻家中使用</span></span>
+          <span class="mini-step"><span class="step-dot">1</span><span data-i18n="appleS1">在 App Store 下载 RemoStation</span></span>
+          <span class="mini-step"><span class="step-dot">2</span><span data-i18n="appleS2">在家中闲置 iPhone / iPad 开启家庭直连</span></span>
+          <span class="mini-step"><span class="step-dot">3</span><span data-i18n="appleS3">出门用 5G 选家庭直连畅玩</span></span>
         </div>
         <div class="disclosures">
           <details class="clean-fold">
-            <summary data-i18n="andFoldBgTitle">手机后台保活必看（小米 / 华为 / OPPO / vivo / 三星）</summary>
-            <div class="fold-body" data-i18n="andFoldBgBody">
-              建议用家里闲置安卓手机并长期插上电源：开启「允许自启动」→ 将 RemoRelay 的电池优化设为「无限制」→ 下拉最近任务卡片右上角点击「锁定」，即可长期稳定在后台维持 UDP 打洞监听。
+            <summary data-i18n="foldStandbyTitle">备用 iPhone / iPad 当客厅基站的使用小技巧</summary>
+            <div class="fold-body" data-i18n="foldStandbyBody">
+              因 iOS 系统后台策略限制，备用 iPhone / iPad 需保持屏幕前台常驻：进入 RemoStation「设置 → 家庭直连 → 进入挂机基站模式」并插上充电线，可打开内置的「极暗护眼息屏模式」减少发热并防止 OLED 烧屏。
             </div>
           </details>
           <details class="clean-fold">
-            <summary data-i18n="andFoldTvTitle">安卓电视 / 电视盒子安装与遥控器操作说明</summary>
-            <div class="fold-body" data-i18n="andFoldTvBody">
-              可将下载好的 RemoRelay-android-universal.apk 拷入 U 盘或通过局域网传包工具推到电视盒子安装。界面已针对 TV D-Pad 遥控器深度适配，打开即可用方向键开启基站并用手机扫电视大屏二维码完成绑定。
+            <summary data-i18n="foldPurchaseTitle">免费试玩与一次买断说明</summary>
+            <div class="fold-body" data-i18n="foldPurchaseBody">
+              RemoStation 免费下载试玩，仅计算画面流畅播放的时间，卡顿不计入。满意后直接在 App 内通过 App Store 一次性买断完整版，无任何订阅与自动续费；完整版随 Apple 账号通用购买，覆盖 iPhone、iPad 与 Apple TV。
             </div>
           </details>
           <details class="clean-fold">
-            <summary data-i18n="foldHashSummary">文件安全校验（SHA-256）</summary>
-            <div class="fold-body">
-              <div class="hash-line">
-                <span id="hashAndroidText" class="hash-val mono">Android APK SHA-256: ...</span>
-                <button id="copyAndroidHashBtn" class="copy-mini" type="button" data-i18n="copyBtn">复制</button>
-              </div>
+            <summary data-i18n="foldNetTitle">出门连不上或没有公网 IPv6 怎么办？</summary>
+            <div class="fold-body" data-i18n="foldNetBody">
+              可在 App 的「家庭直连」卡片点击「按我家网络排查（2 分钟）」查看针对主流路由器的 IPv6 与防火墙设置指引；也可以在主机详情的「在外面玩」中直接使用内置的账号直连模式。
             </div>
           </details>
         </div>
-      </div>
-
-      <!-- Panel 2: Windows Desktop -->
-      <div id="panel-windows" class="obsidian-surface dl-panel" role="tabpanel" data-plat-panel="windows" hidden>
-        <h3 class="dl-panel-title" data-i18n="winTitle">Windows 家庭直连基站</h3>
-        <p class="dl-panel-sub" data-i18n="winSub">单文件绿色免安装，带系统托盘与独立看板；先累计免费试用 30 分钟（重启不重置），满意再一码解锁。</p>
-        <div class="plat-badges">
-          <span class="plat-badge">Windows 10 / 11</span>
-          <span class="plat-badge" data-i18n="badgeGreenPortable">单文件绿色版</span>
-          <span class="plat-badge" data-i18n="badgeTrial30">30 分钟累计免费试用</span>
-        </div>
-        <div class="dl-actions">
-          <a id="dlAmd64Btn" class="btn-primary" href="#" data-i18n="dlWin64">下载 Windows 64 位（主流电脑）</a>
-          <a id="dlArm64Btn" class="btn-glass" href="#" data-i18n="dlWinArm">Windows ARM64</a>
-          <a id="buyWindowsBtn" class="btn-emerald" href="#universal-license" data-i18n="buyWinBtn">获取 Windows 基站专用码 · ¥8</a>
-        </div>
-        <div class="mini-steps">
-          <span class="mini-step"><span class="step-dot">1</span><span data-i18n="s1">电脑打开并放行权限</span></span>
-          <span class="mini-step"><span class="step-dot">2</span><span data-i18n="s2">手机扫码绑定基站</span></span>
-          <span class="mini-step"><span class="step-dot">3</span><span data-i18n="s3">出门选基站模式开玩</span></span>
-        </div>
-        <div class="disclosures">
-          <details class="clean-fold">
-            <summary data-i18n="foldSmartSummary">首次打开遇到 Windows 提示怎么办？</summary>
-            <div class="fold-body" data-i18n="foldSmartBody">
-              个人独立工具在早期版本尚未购买商业证书，初次打开若系统弹出蓝色保护提醒，只需点击左侧「更多信息」→ 右下角「仍要运行」即可启动（内置 30 分钟累计免费试用，可随时输入激活码解锁）。
-            </div>
-          </details>
-          <details class="clean-fold">
-            <summary data-i18n="foldHashSummary">文件安全校验（SHA-256）</summary>
-            <div class="fold-body">
-              <div class="hash-line">
-                <span id="hashAmd64Text" class="hash-val mono">Windows 64 位 (x64): ...</span>
-                <button id="copyAmd64HashBtn" class="copy-mini" type="button" data-i18n="copyBtn">复制</button>
-              </div>
-              <div class="hash-line">
-                <span id="hashArm64Text" class="hash-val mono">Windows ARM64: ...</span>
-                <button id="copyArm64HashBtn" class="copy-mini" type="button" data-i18n="copyBtn">复制</button>
-              </div>
-              <div class="hash-line">
-                <span class="hash-val mono">certutil -hashfile RemoRelay-windows-amd64.exe SHA256</span>
-                <button id="copyVerifyCmdBtn" class="copy-mini" type="button" data-i18n="copyBtn">复制</button>
-              </div>
-            </div>
-          </details>
-        </div>
-      </div>
-
-      <!-- Panel 3: Docker / NAS -->
-      <div id="panel-docker" class="obsidian-surface dl-panel" role="tabpanel" data-plat-panel="docker" hidden>
-        <h3 class="dl-panel-title" data-i18n="dockerPanelTitle">Docker / NAS 家庭直连基站（群晖 · 威联通 · 绿联 · 极空间 · 飞牛）</h3>
-        <p class="dl-panel-sub" data-i18n="dockerPanelSub">极简 Scratch 静态镜像，零功耗 24 小时守护 PS5。部署后在局域网浏览器访问 http://NAS_IP:49296 即可手机扫码绑定与输入激活码。</p>
-        <div class="plat-badges">
-          <span class="plat-badge">amd64 / arm64 / armv7</span>
-          <span class="plat-badge">network_mode: host</span>
-          <span class="plat-badge" data-i18n="badgeWebUIPort">局域网控制台 :49296</span>
-        </div>
-
-        <div class="dl-actions" style="margin-bottom: 16px;">
-          <a id="buyDockerBtn" class="btn-emerald" href="#universal-license" data-i18n="buyLinBtn">获取 Linux / NAS 基站专用码 · ¥8</a>
-          <a class="btn-glass" href="#universal-license" data-i18n="goUniversalBtn">多平台基站通用码 · ¥18</a>
-        </div>
-
-        <div class="code-card">
-          <div class="code-card-head">
-            <span data-i18n="dockerComposeTitle">docker-compose.yml（推荐，支持填写 REMORELAY_LICENSE 自动激活）</span>
-            <button id="copyComposeBtn" class="copy-mini" type="button" data-i18n="copyBtn">复制</button>
-          </div>
-          <pre id="dockerComposeCode" class="mono">services:
-  remorelay:
-    image: api.cyy1688.cn/remostation/remorelay:latest
-    container_name: remorelay
-    network_mode: host
-    restart: unless-stopped
-    volumes:
-      - ./data:/data
-    environment:
-      - REMORELAY_PLATFORM=nas
-      # - REMORELAY_LICENSE=REMO-你的全平台激活码</pre>
-        </div>
-
-        <div class="code-card">
-          <div class="code-card-head">
-            <span data-i18n="dockerRunCnTitle">国内镜像极速启动（docker run）</span>
-            <button id="copyDockerCnBtn" class="copy-mini" type="button" data-i18n="copyBtn">复制</button>
-          </div>
-          <pre id="dockerRunCnCode" class="mono">docker run -d --name remorelay --network host --restart unless-stopped -v /volume1/docker/remorelay:/data api.cyy1688.cn/remostation/remorelay:latest</pre>
-        </div>
-
-        <div class="disclosures">
-          <details class="clean-fold">
-            <summary data-i18n="dockerFoldGlobalTitle">直接拉取地址 & 离线导入包（群晖 / 飞牛图形界面导入）</summary>
-            <div class="fold-body">
-              <div class="hash-line" style="margin-bottom: 10px;">
-                <span id="dockerGlobalImageText" class="hash-val mono">api.cyy1688.cn/remostation/remorelay:latest</span>
-                <button id="copyDockerGlobalBtn" class="copy-mini" type="button" data-i18n="copyBtn">复制</button>
-              </div>
-              <p style="margin: 0 0 10px; font-size: 13px; opacity: .88;" data-i18n="dockerOfflineHint">也可直接下载离线镜像包在群晖 Container Manager / 飞牛 Docker「映像 -&gt; 从文件导入」导入，或执行：docker load -i remorelay-docker-amd64.tar.gz</p>
-              <div class="dl-actions">
-                <a id="dlDockerAmd64Btn" class="btn-glass" href="https://dl.cyy1688.cn/remostation/remorelay-docker-amd64.tar.gz" data-i18n="dlDockerAmd64Btn">离线镜像包 x86_64 (.tar.gz)</a>
-                <a id="dlDockerArm64Btn" class="btn-glass" href="https://dl.cyy1688.cn/remostation/remorelay-docker-arm64.tar.gz" data-i18n="dlDockerArm64Btn">离线镜像包 ARM64 (.tar.gz)</a>
-              </div>
-            </div>
-          </details>
-          <details class="clean-fold">
-            <summary data-i18n="dockerFoldTipsTitle">NAS 部署注意事项（必读）</summary>
-            <div class="fold-body" data-i18n="dockerFoldTipsBody">
-              必须选择 host（与宿主机共享网络）模式，否则容器无法收到 PS5 局域网唤醒广播和公网 IPv6；群晖 / 飞牛用户若开启了系统防火墙，请放行 UDP 49295 与 TCP 49296（仅允许局域网访问）。
-            </div>
-          </details>
-        </div>
-      </div>
-
-      <!-- Panel 4: Linux / Raspberry Pi / OpenWrt -->
-      <div id="panel-linux" class="obsidian-surface dl-panel" role="tabpanel" data-plat-panel="linux" hidden>
-        <h3 class="dl-panel-title" data-i18n="linuxPanelTitle">Linux · 树莓派 · Armbian / 斐讯 N1 · OpenWrt 软路由</h3>
-        <p class="dl-panel-sub" data-i18n="linuxPanelSub">纯静态单一二进制文件，无需 Go / Docker 运行时。安装后自动配置 systemd 守护进程，可在控制台直接查看配对二维码。</p>
-
-        <div class="code-card">
-          <div class="code-card-head">
-            <span data-i18n="linuxOneLinerTitle">Ubuntu / Debian / 树莓派 / Armbian 一键安装（自动识别 x64 / ARM64 / ARMv7）</span>
-            <button id="copyLinuxCmdBtn" class="copy-mini" type="button" data-i18n="copyBtn">复制</button>
-          </div>
-          <pre id="linuxOneLinerCode" class="mono">curl -fsSL https://starexception.github.io/support/remostation/install-linux.sh | sudo bash</pre>
-        </div>
-
-        <div class="dl-actions">
-          <a id="dlLinuxAmd64Btn" class="btn-primary" href="#" data-i18n="dlLin64">Linux x86_64</a>
-          <a id="dlLinuxArm64Btn" class="btn-glass" href="#" data-i18n="dlLinArm64">ARM64（树莓派 / N1）</a>
-          <a id="dlLinuxArmv7Btn" class="btn-glass" href="#" data-i18n="dlLinArmv7">ARMv7（32 位盒子）</a>
-          <a id="buyLinuxBtn" class="btn-emerald" href="#universal-license" data-i18n="buyLinBtn">获取 Linux / NAS 基站专用码 · ¥8</a>
-        </div>
-
-        <div class="disclosures">
-          <details class="clean-fold">
-            <summary data-i18n="linuxFoldOpenWrtTitle">OpenWrt / iStoreOS 软路由安装方式</summary>
-            <div class="fold-body">
-              <div class="hash-line">
-                <span id="openwrtCmdText" class="hash-val mono">wget -qO- ... | sh</span>
-                <button id="copyOpenWrtCmdBtn" class="copy-mini" type="button" data-i18n="copyBtn">复制</button>
-              </div>
-            </div>
-          </details>
-          <details class="clean-fold">
-            <summary data-i18n="foldHashSummary">文件安全校验（SHA-256）</summary>
-            <div class="fold-body">
-              <div class="hash-line">
-                <span id="hashLinAmd64Text" class="hash-val mono">linux-amd64: ...</span>
-                <button id="copyLinAmd64HashBtn" class="copy-mini" type="button" data-i18n="copyBtn">复制</button>
-              </div>
-              <div class="hash-line">
-                <span id="hashLinArm64Text" class="hash-val mono">linux-arm64: ...</span>
-                <button id="copyLinArm64HashBtn" class="copy-mini" type="button" data-i18n="copyBtn">复制</button>
-              </div>
-              <div class="hash-line">
-                <span id="hashLinArmv7Text" class="hash-val mono">linux-armv7: ...</span>
-                <button id="copyLinArmv7HashBtn" class="copy-mini" type="button" data-i18n="copyBtn">复制</button>
-              </div>
-            </div>
-          </details>
-        </div>
-      </div>
-
-      <!-- Panel 5: Mac Standalone Relay + Apple Built-in Relay -->
-      <div id="panel-apple" class="obsidian-surface dl-panel" role="tabpanel" data-plat-panel="apple" hidden>
-        <h3 class="dl-panel-title" data-i18n="applePanelTitle">Mac 独立直连基站版 · Mac / 旧 iPhone 商店内置版</h3>
-        <p class="dl-panel-sub" data-i18n="applePanelSub">由于 Mac App Store 版仍在审核队列中受限，我们已同步推出 Mac 独立基站安装包。独立版不卡商店审核，后续问题修复与网络优化都会优先在这里更快推送；你也可以选择等待 Mac App Store 过审（包含在 Apple 通用买断中免费使用）。</p>
-        <div class="plat-badges">
-          <span class="plat-badge">macOS 11+ · Apple Silicon &amp; Intel Universal</span>
-          <span class="plat-badge" data-i18n="badgeMacStandaloneFast">独立基站版 · 问题修复更新更快</span>
-          <span class="plat-badge" data-i18n="badgeTrial30">30 分钟累计免费试用</span>
-        </div>
-        <div class="dl-actions">
-          <a id="dlMacDmgBtn" class="btn-primary" href="#" data-i18n="dlMacDmgBtn">下载 Mac 独立基站 DMG（v3.1.3 通用版）</a>
-          <a id="buyMacBtn" class="btn-emerald" href="#universal-license" data-i18n="buyMacBtn">获取 Mac 独立基站专用码 · ¥8</a>
-          <a class="btn-glass" href="#universal-license" data-i18n="goUniversalBtn">多平台基站通用码 · ¥18</a>
-          <a id="applePanelAppStoreBtn" class="btn-glass" href="https://apps.apple.com/cn/app/id6815065951" target="_blank" rel="noopener noreferrer" data-i18n="appleStoreWaitBtn" data-app-store-link>前往 App Store（iOS / tvOS · 等 Mac 商店版）</a>
-        </div>
-        <div class="mini-steps">
-          <span class="mini-step"><span class="step-dot">1</span><span data-i18n="macS1">打开 DMG 拖入「应用程序」</span></span>
-          <span class="mini-step"><span class="step-dot">2</span><span data-i18n="macS2">运行基站并用 iPhone 扫码绑定</span></span>
-          <span class="mini-step"><span class="step-dot">3</span><span data-i18n="macS3">出门 5G 选基站模式畅玩</span></span>
-        </div>
-        <div class="disclosures">
-          <details class="clean-fold">
-            <summary data-i18n="appleFoldMacDiffTitle">Mac 独立基站版与 Mac App Store 版有什么区别？</summary>
-            <div class="fold-body" data-i18n="appleFoldMacDiffBody">
-              目前 Mac App Store 版本受限于审核周期，功能迭代与网络兼容性修复难以第一时间送达。官网提供的 Mac 独立基站（RemoRelay.app）不卡审核、下载拖入「应用程序」即可直接打开，后续修复更新更快；因独立基站采用单独的授权与绑定体系，安装后需用手机重新扫码绑定一次，并提供 30 分钟累计免费试用（可选 ¥8 Mac 单平台专用码、¥18 全平台通用码或兼容早期 ¥8 离线长码）。如果您已有或更偏好纯商店生态，也可以耐心等待 Mac App Store 版过审。
-            </div>
-          </details>
-          <details class="clean-fold">
-            <summary data-i18n="appleFoldStandbyTitle">备用 iPhone / iPad 当客厅基站的使用小技巧</summary>
-            <div class="fold-body" data-i18n="appleFoldStandbyBody">
-              因 iOS 系统后台策略限制，备用 iPhone/iPad 需保持屏幕前台常驻：进入 RemoStation「设置 → 家庭直连基站 → 用这台 iPhone 当基站」并插上充电线，可打开内置的「极暗护眼息屏模式」防止 OLED 烧屏与发热。
-            </div>
-          </details>
-          <details class="clean-fold">
-            <summary data-i18n="foldHashSummary">文件安全校验（SHA-256）</summary>
-            <div class="fold-body">
-              <div class="hash-line">
-                <span id="hashMacDmgText" class="hash-val mono">macOS Universal DMG SHA-256: ...</span>
-                <button id="copyMacDmgHashBtn" class="copy-mini" type="button" data-i18n="copyBtn">复制</button>
-              </div>
-              <div class="hash-line">
-                <span class="hash-val mono">shasum -a 256 RemoRelay-macos-universal.dmg</span>
-                <button id="copyMacVerifyCmdBtn" class="copy-mini" type="button" data-i18n="copyBtn">复制</button>
-              </div>
-            </div>
-          </details>
-        </div>
-      </div>
-
-      <!-- Unified All-Platform Offline License Card -->
-      <div id="universal-license" class="obsidian-surface license-banner">
-        <span class="license-top-pill" data-i18n="licBadge">仅限独立家庭直连基站（RemoRelay） · 不含 iPhone / iPad 客户端</span>
-        <h3 class="license-title" data-i18n="licTitle">独立基站授权：单平台专用 ¥8，多平台基站通用 ¥18</h3>
-        <div class="license-warn-note" data-i18n="licWarn">
-          重要提醒：下方激活码仅用于家里挂机的独立「家庭直连基站（RemoRelay）」，不能用于解锁 iPhone / iPad / Apple TV 的 RemoStation 游玩客户端。苹果游玩端没有激活码入口，请直接在 App Store 内购解锁完整版（¥18 一次性买断）。
-        </div>
-        <p class="license-desc" data-i18n="licDesc">
-          所有独立基站均提供 30 分钟累计免费试用（可先跑通外网 IPv6 与 5G 串流）。单平台基站专用码（¥8）仅限所选平台使用，不可跨平台激活（例如买了 Mac 或安卓码仅限对应平台，无法激活 Windows 或 Linux/NAS）；多平台基站通用码（¥18）一码通吃以下全部 6 类独立基站并支持任意跨平台混用。首次激活需联网签发本机证书，日常断网可用，单码均支持最多同时绑定 5 台对应基站设备且支持一键解绑换机：
-        </p>
-        <div class="license-perks">
-          <span class="license-perk" data-i18n="perkMac">Mac 独立基站</span>
-          <span class="license-perk" data-i18n="perkAnd">安卓手机 / 平板</span>
-          <span class="license-perk" data-i18n="perkTv">安卓电视 / 盒子</span>
-          <span class="license-perk" data-i18n="perkWin">Windows 电脑</span>
-          <span class="license-perk" data-i18n="perkNas">Docker / NAS</span>
-          <span class="license-perk" data-i18n="perkLin">Linux / 树莓派 / 软路由</span>
-        </div>
-        <div class="dl-actions" style="margin-bottom: 12px; justify-content: center;">
-          <a id="purchaseBtn" class="btn-emerald" href="#universal-license" data-i18n="buyBtn">获取多平台基站通用码（仅基站·不含 iOS/iPad 端） · ¥18</a>
-          <a id="buyMacCardBtn" class="btn-glass" href="#universal-license" data-i18n="buyMacCard">Mac 独立基站专用（仅基站·不可跨平台） · ¥8</a>
-          <a id="buyWinCardBtn" class="btn-glass" href="#universal-license" data-i18n="buyWinCard">Windows 基站专用（仅基站·不可跨平台） · ¥8</a>
-          <a id="buyAndCardBtn" class="btn-glass" href="#universal-license" data-i18n="buyAndCard">安卓 / 电视盒基站专用（仅基站·不可跨平台） · ¥8</a>
-          <a id="buyLinCardBtn" class="btn-glass" href="#universal-license" data-i18n="buyLinCard">Linux / Docker NAS 基站专用（仅基站·不可跨平台） · ¥8</a>
-        </div>
-        <div class="license-upgrade-note" data-i18n="licLegacyUpgrade">
-          老用户免费升级承诺：此前已购买 ¥8 Windows 旧版离线长码的用户，现已免费自动解锁上述全平台基站 —— 直接在 Mac 独立版、安卓、Docker NAS 或 Linux 中粘贴原激活码即可解锁，无需补差价！
-        </div>
-      </div>
-
-      <div id="contactFallback" class="contact-fallback" hidden>
-        <div data-lang-block="zh-CN">
-          自助发卡正在配置中，请发送邮件至
-          <a href="mailto:578853210@qq.com?subject=RemoRelay%20%E5%85%A8%E5%B9%B3%E5%8F%B0%E9%80%9A%E7%94%A8%E6%BF%80%E6%B4%BB%E7%A0%81">578853210@qq.com</a>
-          （英文：<a href="mailto:svensuperman@outlook.com?subject=RemoRelay%20Universal%20License">svensuperman@outlook.com</a>）获取全平台通用激活码。
-        </div>
-        <div data-lang-block="en-US" hidden>
-          Self-checkout is being prepared. Email
-          <a href="mailto:svensuperman@outlook.com?subject=RemoRelay%20Universal%20License">svensuperman@outlook.com</a>
-          (or <a href="mailto:578853210@qq.com?subject=RemoRelay%20Universal%20License">578853210@qq.com</a>) to get an All-Platform Universal key.
-        </div>
-        <button id="copyEmailBtn" class="copy-mini" style="margin-top: 8px;" type="button" data-i18n="copyEmailBtn">复制邮箱</button>
       </div>
     </section>
 
     <!-- Quiet Footer -->
     <footer class="footer">
       <div class="footer-links">
-        <a id="privacyFooterLink" href="./privacy.html" data-i18n="privacyLink">隐私政策（Apple 版）</a>
-        <a id="relayPrivacyFooterLink" href="./remorelay-privacy.html" data-i18n="relayPrivacyLink">辅助工具隐私说明（RemoRelay）</a>
+        <a id="privacyFooterLink" href="./privacy.html" data-i18n="privacyLink">隐私政策</a>
         <a id="footerAppStoreLink" href="https://apps.apple.com/cn/app/id6815065951" target="_blank" rel="noopener noreferrer" data-app-store-link>App Store</a>
         <a href="mailto:578853210@qq.com">578853210@qq.com</a>
         <a href="mailto:svensuperman@outlook.com">svensuperman@outlook.com</a>
       </div>
       <div data-i18n="disclaimer">
-        RemoStation 与 RemoRelay 为独立开发的第三方主机串流工具，与 Sony Interactive Entertainment Inc. 无关；PlayStation、PS5 为索尼互动娱乐注册商标。
+        RemoStation 是一款独立的第三方远程串流客户端，与索尼互动娱乐（Sony Interactive Entertainment Inc.）没有任何关联，也未获其认可或授权。PlayStation、PS5 及相关名称仅用于说明设备兼容性，均归各自权利人所有。
       </div>
     </footer>
   </main>
@@ -1801,81 +1528,46 @@
   <div id="toast" class="toast" hidden></div>
 
   <script>
-    // 阿里云 OSS 已备案自有域名 HTTPS 直连配置（蜀ICP备2026058640号-1，dl.cyy1688.cn -> remostation-dl）：
-    // 全平台 6 个安装包（含 Android APK、Windows amd64/arm64 EXE、Linux amd64/arm64/armv7）均已实测 HTTPS 200 OK 直连下载。
     const CONFIG = {
       APP_STORE_URL_ZH: "https://apps.apple.com/cn/app/id6815065951",
       APP_STORE_URL_EN: "https://apps.apple.com/us/app/id6815065951",
-      ASSET_BASE_URL: "https://dl.cyy1688.cn/remostation",
-      ANDROID_APK_URL: "https://dl.cyy1688.cn/remostation/RemoRelay-android-universal.apk",
-      ANDROID_APK_SHA256: "194bcda9bd4830fb199af41862fc87d5e43a9a47edac323faa61cdde846831c9",
-      MACOS_DMG_URL: "https://dl.cyy1688.cn/remostation/RemoRelay-macos-universal.dmg",
-      MACOS_DMG_SHA256: "22b0c33f31bfa8b19dd460205f12b042ad0834254f15b71be6f8e169dab97560",
-      WINDOWS_AMD64_URL: "https://dl.cyy1688.cn/remostation/RemoRelay-windows-amd64.exe",
-      WINDOWS_ARM64_URL: "https://dl.cyy1688.cn/remostation/RemoRelay-windows-arm64.exe",
-      AMD64_SHA256: "d888773c90d29eca3191fc7a15bf9aaf787135d9969cdcc962077a36344c71b1",
-      ARM64_SHA256: "aab35ff66ebb52c71f57c417a5415e3ae4f59d40b7b46c15582146d4066a6dc8",
-      LINUX_AMD64_URL: "https://dl.cyy1688.cn/remostation/remorelay-linux-amd64",
-      LINUX_ARM64_URL: "https://dl.cyy1688.cn/remostation/remorelay-linux-arm64",
-      LINUX_ARMV7_URL: "https://dl.cyy1688.cn/remostation/remorelay-linux-armv7",
-      LINUX_AMD64_SHA256: "d96c4ff759a3da21768956e13de14df9d33ddb360d197bb1d113ce8e05a8794c",
-      LINUX_ARM64_SHA256: "802a974468d6a277b7fb2d29ab04838e1fdef28517de75c450888cf3e08bbf1a",
-      LINUX_ARMV7_SHA256: "6e31fe8ce1d32cf4d351251db6223a47cd30a2b0924c4e7a3d850aee1e213644",
-      DOCKER_IMAGE_CN: "api.cyy1688.cn/remostation/remorelay:latest",
-      DOCKER_IMAGE_GLOBAL: "api.cyy1688.cn/remostation/remorelay:latest",
-      DOCKER_TAR_AMD64_URL: "https://dl.cyy1688.cn/remostation/remorelay-docker-amd64.tar.gz",
-      DOCKER_TAR_ARM64_URL: "https://dl.cyy1688.cn/remostation/remorelay-docker-arm64.tar.gz",
-      LINUX_INSTALL_CMD: "curl -fsSL https://starexception.github.io/support/remostation/install-linux.sh | sudo bash",
-      OPENWRT_INSTALL_CMD: "wget -qO- https://raw.githubusercontent.com/StarException/RemoStation/main/windows/deploy/openwrt/install-openwrt.sh | sh",
-      SINGLE_PRICE_ZH: "¥8",
-      SINGLE_PRICE_EN: "$1.99",
-      UNIVERSAL_PRICE_ZH: "¥18",
-      UNIVERSAL_PRICE_EN: "$2.99",
-      PURCHASE_URL: "https://afdian.com/item/1535ac26f21611f1a20c52540083324c",
-      PURCHASE_URL_MAC: "https://afdian.com/item/bb972304f2e011f1a16552540083324c",
-      PURCHASE_URL_WINDOWS: "https://afdian.com/item/29bc1dceef2311f1853c525400c8052f",
-      PURCHASE_URL_ANDROID: "https://afdian.com/item/9395c21ef21511f1b84f52540083324c",
-      PURCHASE_URL_LINUX: "https://afdian.com/item/f688ebb2f21511f193dc525400c8052f",
       PRIVACY_URL: "./privacy.html",
-      RELAY_PRIVACY_URL: "./remorelay-privacy.html",
-      SUPPORT_EMAIL_ZH: "578853210@qq.com",
-      SUPPORT_EMAIL_EN: "svensuperman@outlook.com"
+      SUPPORT_MAILTO_ZH: "mailto:578853210@qq.com?subject=RemoStation%20%E4%BD%BF%E7%94%A8%E5%8F%8D%E9%A6%88",
+      SUPPORT_MAILTO_EN: "mailto:svensuperman@outlook.com?subject=RemoStation%20Support"
     };
-
-    const PLATFORMS = ["android", "windows", "docker", "linux", "apple"];
 
     const I18N = {
       "zh-CN": {
-        navStation: "家庭基站",
-        navPlatforms: "全平台",
-        navDownload: "下载",
-        heroBadge: "RemoStation 3.1 · 全形态家庭直连基站",
-        heroLine1: "出门玩 PS5，",
+        navStation: "家庭直连",
+        navPlatforms: "Apple 全平台",
+        navGuide: "使用说明",
+        heroBadge: "RemoStation · Apple 生态原生串流与家庭直连",
+        heroLine1: "出门玩家里主机，",
         heroLine2: "像在家一样稳。",
-        heroSub: "家里放一台 Mac、旧 iPhone、安卓手机/电视盒子、Windows、群晖/威联通 NAS 或树莓派当专属基站，不折腾路由、不租云机，出门 5G 也流畅。",
-        ctaWin: "选择并部署家庭基站",
-        ctaApple: "App Store 下载",
+        heroSub: "原生覆盖 iPhone、iPad 与 Apple TV。用家里的闲置 iPhone 或 iPad 一键开启内置「家庭直连」，无需公网 IP、无需折腾路由器，出门 5G 同样清晰跟手。",
+        ctaApple: "前往 App Store 下载",
+        ctaGuide: "查看使用说明",
         hm1Title: "家中稳接完整画质",
-        hm1Sub: "专属基站就驻守在 PS5 身旁",
+        hm1Sub: "内置家庭直连驻守在主机身旁",
         hm2Title: "5G / 弱网流畅护航",
         hm2Sub: "按键与游戏声音始终优先跟手",
         hm3Title: "4K · HDR · 最高 120 帧",
-        hm3Sub: "清晰细腻 · 告别公共中转压缩",
+        hm3Sub: "MetalFX 超分 · 告别公共中转压缩",
         cmpKicker: "对比其他外网方案",
         cmpTitle: "告别绕路与花屏。",
-        cmpSub: "同样在外面玩 PS5，家庭基站从家里就先把体验稳住。",
+        cmpSub: "同样在外面玩家里主机，内置家庭直连从家里就先把体验稳住。",
         cmpOldTitle: "传统公网直连 / 公共中转",
         cmpOldTag: "无保护 · 易波动",
         cmpOld1: "没有公网地址，回家路由器配置繁琐",
         cmpOld2: "绕道第三方公共服务器，晚高峰易拥堵且需月租",
         cmpOld3: "外面信号稍一波动就糊屏、定格、按键跟不上",
-        cmpNewTitle: "RemoStation 3.1 家庭直连基站",
-        cmpNewTag: "3.1 核心优势",
-        cmpNew1: "自家宽带直达手机，不经公共机房压缩、清晰低延迟",
+        cmpNewTitle: "RemoStation 内置家庭直连",
+        cmpNewTag: "核心优势",
+        cmpNew1: "自家宽带端到端加密直达设备，不经公共机房压缩",
         cmpNew2: "5G 弱网下优先保住按键与游戏声音，减少花屏断流",
-        cmpNew3: "打开扫码即用免配路由，Mac / Android / Windows / NAS / Linux 全形态支持（iPhone 与过审后 Mac 商店版免费内置）",
+        cmpNew3: "闲置 iPhone / iPad 内置开启，同一 Apple 账号自动同步配对",
         v3Title: "每一处细节，都为顺手。",
-        v3Sub: "现已全面拓展全形态家庭直连基站，家中任意闲置设备都能秒变专属中转节点。",
+        v3Sub: "从画质、震动反馈到多路线管理，专为 Apple 生态深度打磨。",
         bentoStandby: "可随时唤醒",
         bentoMode1: "家里 Wi-Fi",
         bentoMode2: "家庭直连基站",
@@ -1884,148 +1576,82 @@
         meterTag: "5G 流量游玩",
         meterDur: "本局 42 分钟 · 4K",
         meterRight: "自动记录实际消耗",
+        standbyCardTitle: "客厅备用 iPhone",
+        standbyCardLive: "基站运行中",
+        standbyRow1: "挂机基站模式",
+        standbyRow1Val: "已开启",
+        standbyRow2: "极暗护眼息屏",
+        standbyRow2Val: "防烧屏",
+        standbyRow3: "iCloud 钥匙串",
+        standbyRow3Val: "自动同步",
         b1Title: "一台主机，多种连法",
-        b1Desc: "家里 Wi-Fi、外网直连与家庭基站收进同一张主机卡，点一下直接开玩。",
-        b2Title: "Mac 独立版与苹果内置基站双选择",
-        b2Desc: "Mac 商店版因审核受限，可先下载 Mac 独立基站版本，后续问题修复更新更快；也可等商店版过审后免费开启。",
+        b1Desc: "家里 Wi-Fi、外网直连与家庭直连收进同一张主机卡，点一下直接开玩。",
+        b2Title: "闲置 iPhone / iPad 内置基站",
+        b2Desc: "在闲置 iPhone 或 iPad 的 RemoStation 中一键进入挂机基站模式，支持极暗护眼息屏与 iCloud 自动同步配对。",
         b4Title: "iPhone Duo 折叠屏适配",
         b4Desc: "展开大屏、合盖外屏与竖屏半折支架模式都能顺手开玩。",
         b3Title: "流量消耗清晰可见",
-        b3Desc: "出门用流量玩完一局，游玩记录直接展示当次实际流量消耗。",
-        platKicker: "苹果串流游玩客户端（App Store）",
-        platTitle: "一个 App，全系苹果设备通用。",
-        platSub: "免费下载试玩 · App Store 一次性买断 ¥18（非订阅）· 同一 Apple 账号多设备通用。仅通过 App Store 内购解锁，不使用外部激活码。",
-        p1Sub: "4K · HDR · 最高 120 帧 · 可当备用基站",
+        b3Desc: "出门用流量玩完一局，游玩记录直接展示当次与月度实际流量消耗。",
+        platKicker: "Apple 串流客户端（App Store）",
+        platTitle: "一个 App，多台苹果设备通用。",
+        platSub: "免费下载试玩 · App Store 一次性内购买断（无订阅、无自动续费）· 同一 Apple 账号多设备通用。",
+        p1Sub: "4K · HDR · 最高 120 帧 · 支持挂机基站",
         p2DuoSub: "内外屏 · 半折支架模式",
         p2DuoTag: "折叠屏适配",
-        p2Sub: "4K · HDR · 自由缩放窗口",
-        p3Sub: "桌面畅玩 · 独立基站版现已开放",
-        p3Tag: "商店审核中 · 独立版可用",
+        p2Sub: "4K · HDR · 自由缩放窗口 · 支持挂机基站",
         p4Sub: "4K · HDR · 客厅扫码即玩",
-        p5Sub: "4K · HDR · 空间影院巨幕",
-        p5Tag: "即将上线",
-        platCta: "前往 App Store 免费下载试玩（内购买断 ¥18）",
-        dlKicker: "独立家庭直连基站（RemoRelay · 仅中转用）",
-        dlTitle: "家中任意闲置设备，都能当基站",
-        dlSub: "注意：下方软件均为放家里挂机用的中转基站（RemoRelay），不是用来看画面玩游戏的安卓 / Windows 游玩客户端（游玩端目前仅支持上方 Apple App Store 版）。所有独立基站均享 30 分钟累计免费试用，可按需购买单平台基站码（¥8）或多平台基站通用码（¥18）。Mac 商店版因审核受限可先用 Mac 独立基站，也可等商店版过审后免费内置使用。",
-        tabAndroid: "安卓手机 / 电视盒子",
-        tabWindows: "Windows 电脑",
-        tabDocker: "Docker / NAS",
-        tabLinux: "Linux / 树莓派 / 软路由",
-        tabApple: "Mac 独立版 / 旧 iPhone",
-        badgeTrial30: "30 分钟累计免费试用",
-        badgeGreenPortable: "单文件绿色版",
-        badgeWebUIPort: "局域网控制台 :49296",
-        badgeAppleFree: "Apple 通用买断已包含，无需重复付费",
-        badgeMacStandaloneFast: "独立基站版 · 问题修复更新更快",
-        andPanelTitle: "RemoRelay Android 通用基站版（手机 · 平板 · 电视盒子）",
-        andPanelSub: "一个安装包同时适配安卓手机、平板与 Android TV / 当贝 / 小米盒子 / 机顶盒，已内置 16 KB 页对齐与电视遥控器焦点导航。",
-        dlAndroidBtn: "下载安卓通用 APK（v3.1.4）",
-        dlMacDmgBtn: "下载 Mac 独立基站 DMG（v3.1.3 通用版）",
-        buyAndBtnPrefix: "获取 Android 基站专用码",
-        buyMacBtnPrefix: "获取 Mac 独立基站专用码",
-        buyWinBtnPrefix: "获取 Windows 基站专用码",
-        buyLinBtnPrefix: "获取 Linux / NAS 基站专用码",
-        goUniversalPrefix: "多平台基站通用码",
-        buyMacCardPrefix: "Mac 独立基站专用（仅基站·不可跨平台）",
-        buyWinCardPrefix: "Windows 基站专用（仅基站·不可跨平台）",
-        buyAndCardPrefix: "安卓 / 电视盒基站专用（仅基站·不可跨平台）",
-        buyLinCardPrefix: "Linux / Docker NAS 基站专用（仅基站·不可跨平台）",
-        goLicenseBtn: "获取多平台基站通用码（仅基站·不含 iOS/iPad 端）",
-        appleStoreWaitBtn: "前往 App Store（iOS / tvOS · 等 Mac 商店版）",
-        macS1: "打开 DMG 拖入「应用程序」",
-        macS2: "运行基站并用 iPhone 扫码绑定",
-        macS3: "出门 5G 选基站模式畅玩",
-        andS1: "安装并允许前台通知",
-        andS2: "开启基站并用 iPhone 扫码配对",
-        andS3: "插电连 Wi-Fi 常驻家中使用",
-        andFoldBgTitle: "手机后台保活必看（小米 / 华为 / OPPO / vivo / 三星）",
-        andFoldBgBody: "建议用家里闲置安卓手机并长期插上电源：开启「允许自启动」→ 将 RemoRelay 的电池优化设为「无限制」→ 下拉最近任务卡片右上角点击「锁定」，即可长期稳定在后台维持 UDP 打洞监听。",
-        andFoldTvTitle: "安卓电视 / 电视盒子安装与遥控器操作说明",
-        andFoldTvBody: "可将下载好的 RemoRelay-android-universal.apk 拷入 U 盘或通过局域网传包工具推到电视盒子安装。界面已针对 TV D-Pad 遥控器深度适配，打开即可用方向键开启基站并用手机扫电视大屏二维码完成绑定。",
-        winTitle: "Windows 家庭直连基站",
-        winSub: "单文件绿色免安装，带系统托盘与独立看板；先累计免费试用 30 分钟（重启不重置），满意再一码解锁。",
-        dlWin64: "下载 Windows 64 位（主流电脑）",
-        dlWinArm: "Windows ARM64",
-        s1: "电脑打开并放行权限",
-        s2: "手机扫码绑定基站",
-        s3: "出门选基站模式开玩",
-        foldSmartSummary: "首次打开遇到 Windows 提示怎么办？",
-        foldSmartBody: "个人独立工具在早期版本尚未购买商业证书，初次打开若系统弹出蓝色保护提醒，只需点击左侧「更多信息」→ 右下角「仍要运行」即可启动（内置 30 分钟累计免费试用，可随时输入激活码解锁）。",
-        dockerPanelTitle: "Docker / NAS 家庭直连基站（群晖 · 威联通 · 绿联 · 极空间 · 飞牛）",
-        dockerPanelSub: "极简 Scratch 静态镜像，零功耗 24 小时守护 PS5。部署后在局域网浏览器访问 http://NAS_IP:49296 即可手机扫码绑定与输入激活码。",
-        dockerComposeTitle: "docker-compose.yml（推荐，支持填写 REMORELAY_LICENSE 自动激活）",
-        dockerRunCnTitle: "国内镜像极速启动（docker run）",
-        dockerFoldGlobalTitle: "直接拉取地址 & 离线导入包（群晖 / 飞牛图形界面导入）",
-        dockerOfflineHint: "也可直接下载离线镜像包在群晖 Container Manager / 飞牛 Docker「映像 -> 从文件导入」导入，或执行：docker load -i remorelay-docker-amd64.tar.gz",
-        dlDockerAmd64Btn: "离线镜像包 x86_64 (.tar.gz)",
-        dlDockerArm64Btn: "离线镜像包 ARM64 (.tar.gz)",
-        dockerFoldTipsTitle: "NAS 部署注意事项（必读）",
-        dockerFoldTipsBody: "必须选择 host（与宿主机共享网络）模式，否则容器无法收到 PS5 局域网唤醒广播和公网 IPv6；群晖 / 飞牛用户若开启了系统防火墙，请放行 UDP 49295 与 TCP 49296（仅允许局域网访问）。",
-        linuxPanelTitle: "Linux · 树莓派 · Armbian / 斐讯 N1 · OpenWrt 软路由",
-        linuxPanelSub: "纯静态单一二进制文件，无需 Go / Docker 运行时。安装后自动配置 systemd 守护进程，可在控制台直接查看配对二维码。",
-        linuxOneLinerTitle: "Ubuntu / Debian / 树莓派 / Armbian 一键安装（自动识别 x64 / ARM64 / ARMv7）",
-        dlLin64: "Linux x86_64",
-        dlLinArm64: "ARM64（树莓派 / N1）",
-        dlLinArmv7: "ARMv7（32 位盒子）",
-        linuxFoldOpenWrtTitle: "OpenWrt / iStoreOS 软路由安装方式",
-        applePanelTitle: "Mac 独立直连基站版 · Mac / 旧 iPhone 商店内置版",
-        applePanelSub: "由于 Mac App Store 版仍在审核队列中受限，我们已同步推出 Mac 独立基站安装包。独立版不卡商店审核，后续问题修复与网络优化都会优先在这里更快推送；你也可以选择等待 Mac App Store 过审（包含在 Apple 通用买断中免费使用）。",
-        appleFoldMacDiffTitle: "Mac 独立基站版与 Mac App Store 版有什么区别？",
-        appleFoldMacDiffBody: "目前 Mac App Store 版本受限于审核周期，功能迭代与网络兼容性修复难以第一时间送达。官网提供的 Mac 独立基站（RemoRelay.app）不卡审核、下载拖入「应用程序」即可直接打开，后续修复更新更快；因独立基站采用单独的授权与绑定体系，安装后需用手机重新扫码绑定一次，并提供 30 分钟累计免费试用（可选 ¥8 Mac 单平台专用码、¥18 全平台通用码或兼容早期 ¥8 离线长码）。如果您已有或更偏好纯商店生态，也可以耐心等待 Mac App Store 版过审。",
-        appleFoldStandbyTitle: "备用 iPhone / iPad 当客厅基站的使用小技巧",
-        appleFoldStandbyBody: "因 iOS 系统后台策略限制，备用 iPhone/iPad 需保持屏幕前台常驻：进入 RemoStation「设置 → 家庭直连基站 → 用这台 iPhone 当基站」并插上充电线，可打开内置的「极暗护眼息屏模式」防止 OLED 烧屏与发热。",
-        licBadge: "仅限独立家庭直连基站（RemoRelay） · 不含 iPhone / iPad 客户端",
-        licTitle: "独立基站授权：单平台专用 ¥8，多平台基站通用 ¥18",
-        licWarn: "重要提醒：下方激活码仅用于家里挂机的独立「家庭直连基站（RemoRelay）」，不能用于解锁 iPhone / iPad / Apple TV 的 RemoStation 游玩客户端。苹果游玩端没有激活码入口，请直接在 App Store 内购解锁完整版（¥18 一次性买断）。",
-        licDesc: "所有独立基站均提供 30 分钟累计免费试用（可先跑通外网 IPv6 与 5G 串流）。单平台基站专用码（¥8）仅限所选平台使用，不可跨平台激活（例如买了 Mac 或安卓码仅限对应平台，无法激活 Windows 或 Linux/NAS）；多平台基站通用码（¥18）一码通吃以下全部 6 类独立基站并支持任意跨平台混用。首次激活需联网签发本机证书，日常断网可用，单码均支持最多同时绑定 5 台对应基站设备且支持一键解绑换机：",
-        perkMac: "Mac 独立基站",
-        perkAnd: "安卓手机 / 平板",
-        perkTv: "安卓电视 / 盒子",
-        perkWin: "Windows 电脑",
-        perkNas: "Docker / NAS",
-        perkLin: "Linux / 树莓派 / 软路由",
-        buyBtnPrefix: "获取多平台基站通用码（仅基站·不含 iOS/iPad 端）",
-        licLegacyUpgrade: "老用户免费升级承诺：此前已购买 ¥8 Windows 旧版离线长码的用户，现已免费自动解锁上述全平台基站 —— 直接在 Mac 独立版、安卓、Docker NAS 或 Linux 中粘贴原激活码即可解锁，无需补差价！",
-        copyEmailBtn: "复制邮箱",
-        foldHashSummary: "文件安全校验（SHA-256）",
-        copyBtn: "复制",
-        privacyLink: "隐私政策（Apple 版）",
-        relayPrivacyLink: "辅助工具隐私说明（RemoRelay）",
-        disclaimer: "RemoStation 与 RemoRelay 为独立开发的第三方主机串流工具，与 Sony Interactive Entertainment Inc. 无关；PlayStation、PS5 为索尼互动娱乐注册商标。",
-        copiedToast: "已复制"
+        platCta: "前往 App Store 免费下载试玩",
+        guideKicker: "使用说明与帮助",
+        guideTitle: "两分钟开启 Apple 内置家庭直连",
+        guideSub: "无需安装额外软件，直接使用同一 Apple 账号下的闲置 iPhone 或 iPad 即可开启家庭直连基站。",
+        applePanelTitle: "闲置 iPhone / iPad 内置家庭直连",
+        applePanelSub: "将家里的闲置 iPhone 或 iPad 接入与游戏主机相同的家庭网络，打开 RemoStation 内的「家庭直连」开关，即可自动通过 iCloud 钥匙串同步到外出使用的 Apple 设备。",
+        badgeAppleFree: "Apple 通用购买内免费包含",
+        badgeE2EE: "端到端加密 · 零自有服务器",
+        contactBtn: "联系开发者",
+        appleS1: "在 App Store 下载 RemoStation",
+        appleS2: "在家中闲置 iPhone / iPad 开启家庭直连",
+        appleS3: "出门用 5G 选家庭直连畅玩",
+        foldStandbyTitle: "备用 iPhone / iPad 当客厅基站的使用小技巧",
+        foldStandbyBody: "因 iOS 系统后台策略限制，备用 iPhone / iPad 需保持屏幕前台常驻：进入 RemoStation「设置 → 家庭直连 → 进入挂机基站模式」并插上充电线，可打开内置的「极暗护眼息屏模式」减少发热并防止 OLED 烧屏。",
+        foldPurchaseTitle: "免费试玩与一次买断说明",
+        foldPurchaseBody: "RemoStation 免费下载试玩，仅计算画面流畅播放的时间，卡顿不计入。满意后直接在 App 内通过 App Store 一次性买断完整版，无任何订阅与自动续费；完整版随 Apple 账号通用购买，覆盖 iPhone、iPad 与 Apple TV。",
+        foldNetTitle: "出门连不上或没有公网 IPv6 怎么办？",
+        foldNetBody: "可在 App 的「家庭直连」卡片点击「按我家网络排查（2 分钟）」查看针对主流路由器的 IPv6 与防火墙设置指引；也可以在主机详情的「在外面玩」中直接使用内置的账号直连模式。",
+        privacyLink: "隐私政策",
+        disclaimer: "RemoStation 是一款独立的第三方远程串流客户端，与索尼互动娱乐（Sony Interactive Entertainment Inc.）没有任何关联，也未获其认可或授权。PlayStation、PS5 及相关名称仅用于说明设备兼容性，均归各自权利人所有。"
       },
       "en-US": {
-        navStation: "Base Station",
+        navStation: "Home Relay",
         navPlatforms: "Apple Apps",
-        navDownload: "Download",
-        heroBadge: "RemoStation 3.1 · Multi-Platform Home Base Station",
-        heroLine1: "Play PS5 Anywhere,",
+        navGuide: "Guide",
+        heroBadge: "RemoStation · Native Apple Streaming & Home Relay",
+        heroLine1: "Play Your Home Console,",
         heroLine2: "Smooth as Home.",
-        heroSub: "Turn a Mac, spare iPhone, Android phone/TV box, Windows PC, Docker NAS, or Raspberry Pi into a private Home Base Station — no router setup, no cloud server rent, smooth even on 5G.",
-        ctaWin: "Deploy Home Base Station",
-        ctaApple: "App Store",
+        heroSub: "Built natively for iPhone, iPad, and Apple TV. Turn a spare iPhone or iPad at home into a private Home Relay in one tap — no public IP, no router headaches, smooth even on 5G.",
+        ctaApple: "Download on the App Store",
+        ctaGuide: "Setup Guide",
         hm1Title: "Caught Clean at Home",
-        hm1Sub: "Station stays right beside your PS5",
+        hm1Sub: "Built-in relay sits right beside your console",
         hm2Title: "Protected on 5G",
         hm2Sub: "Controls & audio always stay snappy",
         hm3Title: "4K · HDR · Up to 120fps",
-        hm3Sub: "Crisp detail with zero cloud compression",
-        cmpKicker: "Why Base Station",
+        hm3Sub: "MetalFX upscaling · zero cloud compression",
+        cmpKicker: "Why Home Relay",
         cmpTitle: "Skip Detours & Glitches.",
-        cmpSub: "Instead of struggling over mobile signals, your home Base Station shields every frame from home.",
+        cmpSub: "Instead of struggling over mobile signals, your built-in Home Relay shields every frame from home.",
         cmpOldTitle: "Direct Internet / Public Relays",
         cmpOldTag: "Unprotected · Variable",
         cmpOld1: "Hard to reach home without a public address",
         cmpOld2: "Shared relays lag at peak hours or require monthly subscriptions",
         cmpOld3: "Signal drops trigger glitches, freezes, or missed button inputs",
-        cmpNewTitle: "RemoStation 3.1 Home Base Station",
-        cmpNewTag: "3.1 Core Advantage",
-        cmpNew1: "Direct home-to-phone connection — sharper picture & lower latency",
+        cmpNewTitle: "RemoStation Built-in Home Relay",
+        cmpNewTag: "Core Advantage",
+        cmpNew1: "End-to-end encrypted direct home-to-device stream with zero cloud compression",
         cmpNew2: "Built-in protection keeps controls and game audio smooth on 5G",
-        cmpNew3: "Scan once to pair — Standalone Base Stations for Mac, Android, Windows, NAS & Linux (plus built-in free with App Store edition)",
+        cmpNew3: "Built into spare iPhone / iPad with automatic iCloud sync on your Apple Account",
         v3Title: "Every Detail Built for Comfort.",
-        v3Sub: "Expanded in RemoStation 3.1 so virtually any spare device at home can become your private Base Station.",
+        v3Sub: "Crafted natively for Apple devices — from 4K upscaling and haptics to unified multi-route cards.",
         bentoStandby: "Ready to Wake",
         bentoMode1: "Home Wi-Fi",
         bentoMode2: "Home Base Station",
@@ -2034,247 +1660,55 @@
         meterTag: "5G Cellular",
         meterDur: "42 min · 4K",
         meterRight: "Auto-tracked usage",
+        standbyCardTitle: "Spare iPhone at Home",
+        standbyCardLive: "Relay Active",
+        standbyRow1: "Standby Station Mode",
+        standbyRow1Val: "On",
+        standbyRow2: "OLED Dim Screen",
+        standbyRow2Val: "Protected",
+        standbyRow3: "iCloud Keychain",
+        standbyRow3Val: "Synced",
         b1Title: "One Console, Every Path",
-        b1Desc: "Home Wi-Fi, internet direct, and Base Station neatly in one card — pick and play.",
-        b2Title: "Mac Standalone & App Store Editions",
-        b2Desc: "While the Mac App Store version is held up in review, download the Standalone Mac Base Station now for faster fixes and updates — or wait for the App Store release.",
+        b1Desc: "Home Wi-Fi, internet direct, and Home Relay neatly in one card — pick and play.",
+        b2Title: "Built-in Spare iPhone / iPad Relay",
+        b2Desc: "Turn a spare iPhone or iPad into a Home Relay right inside RemoStation, with OLED-safe Dim Screen mode and automatic iCloud sync.",
         b4Title: "Built for iPhone Duo",
         b4Desc: "Play smoothly on the full inner display, outer screen, or half-folded stand mode.",
         b3Title: "Clear Cellular Data Stats",
-        b3Desc: "Play History automatically records how much mobile data each session used.",
-        platKicker: "Apple Play Client (App Store)",
+        b3Desc: "Play History automatically tracks per-session and monthly mobile data usage.",
+        platKicker: "Apple Streaming Client (App Store)",
         platTitle: "One App Across Your Apple Devices.",
-        platSub: "Free to try · One-time App Store IAP (no subscription) · Universal across your Apple Account. Unlocked strictly via App Store IAP — external license keys do not apply.",
-        p1Sub: "4K · HDR · Up to 120fps · Standby Station",
+        platSub: "Free to try · One-time App Store In-App Purchase (no subscription) · Universal across your Apple Account.",
+        p1Sub: "4K · HDR · Up to 120fps · Standby Relay",
         p2DuoSub: "Inner, outer & stand mode",
         p2DuoTag: "Foldable Ready",
-        p2Sub: "4K · HDR · Resizable UI",
-        p3Sub: "Desktop play · Standalone Station ready now",
-        p3Tag: "In App Review · Standalone Ready",
+        p2Sub: "4K · HDR · Resizable UI · Standby Relay",
         p4Sub: "4K · HDR · Instant QR TV",
-        p5Sub: "4K · HDR · Spatial cinema",
-        p5Tag: "Coming Soon",
-        platCta: "Download Free on the App Store (One-Time IAP)",
-        dlKicker: "Standalone Home Base Station (RemoRelay · Relay Only)",
-        dlTitle: "Turn Any Spare Device Into Your Base Station",
-        dlSub: "Note: Downloads below are home relay servers (RemoRelay) that run at home — not Android or Windows game-streaming clients (the play app is currently Apple App Store only). Every standalone station includes a cumulative 30-minute free trial before unlocking with a single-platform ($1.99) or multi-platform ($2.99) Base Station key. While Mac App Store is held up in review, grab the Mac Standalone Base Station or wait for the App Store edition.",
-        tabAndroid: "Android Phone / TV Box",
-        tabWindows: "Windows PC",
-        tabDocker: "Docker / NAS",
-        tabLinux: "Linux / Pi / Router",
-        tabApple: "Mac Standalone / iPhone",
-        badgeTrial30: "30-min Cumulative Free Trial",
-        badgeGreenPortable: "Single Portable EXE",
-        badgeWebUIPort: "LAN Web Console :49296",
-        badgeAppleFree: "Included Free in Apple Universal Purchase",
-        badgeMacStandaloneFast: "Standalone Edition · Faster Fixes",
-        andPanelTitle: "RemoRelay for Android (Phone · Tablet · Android TV)",
-        andPanelSub: "One universal APK built for Android phones, tablets, and TV boxes with 16 KB page-aligned native libs and full TV remote D-Pad focus support.",
-        dlAndroidBtn: "Download Universal APK (v3.1.4)",
-        dlMacDmgBtn: "Download Mac Standalone DMG (v3.1.3 Universal)",
-        buyAndBtnPrefix: "Android Relay Key",
-        buyMacBtnPrefix: "Mac Standalone Relay Key",
-        buyWinBtnPrefix: "Windows Relay Key",
-        buyLinBtnPrefix: "Linux / NAS Relay Key",
-        goUniversalPrefix: "Multi-Platform Relay Key",
-        buyMacCardPrefix: "Mac Standalone Relay Only (No Cross-Platform)",
-        buyWinCardPrefix: "Windows Relay Only (No Cross-Platform)",
-        buyAndCardPrefix: "Android / TV Relay Only (No Cross-Platform)",
-        buyLinCardPrefix: "Linux / Docker NAS Relay Only (No Cross-Platform)",
-        goLicenseBtn: "Get Multi-Platform Base Station Key (Relay Only)",
-        appleStoreWaitBtn: "App Store (iOS / tvOS · Wait for Mac Store)",
-        macS1: "Open DMG & drag to Applications",
-        macS2: "Launch & scan QR from iPhone",
-        macS3: "Pick Base Station away from home",
-        andS1: "Install & allow notification",
-        andS2: "Start service & scan QR",
-        andS3: "Keep plugged in on Wi-Fi",
-        andFoldBgTitle: "Keep-Alive Tips for Android Phones (Xiaomi / Huawei / OPPO / vivo / Samsung)",
-        andFoldBgBody: "Keep a spare Android phone plugged in, enable Auto-start, set Battery Optimization for RemoRelay to Unrestricted, and lock it in Recents so UDP hole-punching stays online 24/7.",
-        andFoldTvTitle: "Installing & Controlling on Android TV / Set-Top Boxes",
-        andFoldTvBody: "Sideload RemoRelay-android-universal.apk via USB drive or ADB/LAN installer. Full D-Pad remote focus is supported — start the relay and scan the QR code on your TV screen.",
-        winTitle: "RemoRelay for Windows",
-        winSub: "Single portable executable with system tray and glass dashboard. Includes a persistent 30-minute free trial before unlocking.",
-        dlWin64: "Windows 64-bit (x64)",
-        dlWinArm: "Windows ARM64",
-        s1: "Open & allow network",
-        s2: "Scan QR from phone",
-        s3: "Play smoothly outside",
-        foldSmartSummary: "First-run \"Windows protected your PC\" prompt?",
-        foldSmartBody: "As an indie tool without a commercial certificate yet, click \"More info\" -> \"Run anyway\" on the first prompt. Enjoy 30 cumulative trial minutes before unlocking with a license key.",
-        dockerPanelTitle: "Docker / NAS Base Station (Synology · QNAP · UGREEN · Unraid)",
-        dockerPanelSub: "Tiny scratch-based multi-arch container built for 24/7 low-power NAS hosting. Open http://<NAS_IP>:49296 in any LAN browser to scan QR or enter your license key.",
-        dockerComposeTitle: "docker-compose.yml (supports REMORELAY_LICENSE env auto-unlock)",
-        dockerRunCnTitle: "Quick start with Mainland China mirror (docker run)",
-        dockerFoldGlobalTitle: "Registry pull address & offline tarballs (GUI import)",
-        dockerOfflineHint: "Or download an offline archive and import in Synology / NAS GUI, or run: docker load -i remorelay-docker-amd64.tar.gz",
-        dlDockerAmd64Btn: "Offline Tarball x86_64 (.tar.gz)",
-        dlDockerArm64Btn: "Offline Tarball ARM64 (.tar.gz)",
-        dockerFoldTipsTitle: "NAS Networking Requirements",
-        dockerFoldTipsBody: "Always use host network mode so PS5 LAN wake broadcasts and native IPv6 reach the container cleanly. Allow UDP 49295 and LAN-only TCP 49296 if your NAS firewall is enabled.",
-        linuxPanelTitle: "Linux · Raspberry Pi · Armbian · OpenWrt Router",
-        linuxPanelSub: "Static single binary with zero runtime dependencies. Automatically configures a systemd daemon and prints a terminal pairing QR code.",
-        linuxOneLinerTitle: "One-line systemd installer for Ubuntu / Debian / Raspberry Pi (x64, arm64, armv7)",
-        dlLin64: "Linux x86_64",
-        dlLinArm64: "ARM64 (Raspberry Pi)",
-        dlLinArmv7: "ARMv7 (32-bit)",
-        linuxFoldOpenWrtTitle: "OpenWrt / iStoreOS router installation",
-        applePanelTitle: "Mac Standalone Base Station & App Store Edition",
-        applePanelSub: "Because the Mac App Store release is held up in Apple review, we released a Standalone Mac Base Station DMG. Future bug fixes and network improvements ship here much faster without review delays — or you may wait for the App Store edition (included free with Apple Universal Purchase).",
-        appleFoldMacDiffTitle: "Standalone Mac Base Station vs Mac App Store Edition",
-        appleFoldMacDiffBody: "With the Mac App Store edition delayed by review bottlenecks, the Standalone DMG (RemoRelay.app) can be dragged straight into Applications and receives fixes and network compatibility updates much faster. Because it uses a standalone licensing system, you will scan its QR code once from your phone to pair, and enjoy a 30-minute cumulative free trial (unlock with a $1.99 Mac-only key, $2.99 Universal Bundle, or legacy $1.99 key) — or wait for the App Store release if you prefer pure Store distribution.",
-        appleFoldStandbyTitle: "Tips for Spare iPhone / iPad Standby Station",
-        appleFoldStandbyBody: "Because iOS restricts background sockets, keep RemoStation open on screen in Settings -> Home Base Station -> Use This iPhone as Base Station, plug in power, and enable Dim Screen to protect OLED displays.",
-        licBadge: "Standalone Base Station Only (RemoRelay) · Excludes iOS / iPadOS App",
-        licTitle: "Base Station Keys: Single-Platform $1.99 · Multi-Platform $2.99",
-        licWarn: "Important: License keys below ONLY unlock Standalone Home Base Stations (RemoRelay). They CANNOT unlock the iPhone / iPad / Apple TV RemoStation play app (which has no key entry and must be unlocked via App Store IAP).",
-        licDesc: "Test freely for 30 cumulative minutes first. Single-platform keys ($1.99) are strictly locked to that relay platform; the Multi-Platform Base Station Key ($2.99) mixes freely across all 6 standalone relay platforms below (excluding iOS/iPadOS App Store clients). Exchanges once online for a local certificate (usable offline daily), up to 5 base station devices with one-click unbind:",
-        perkMac: "Mac Standalone",
-        perkAnd: "Android Phone / Tablet",
-        perkTv: "Android TV / Box",
-        perkWin: "Windows PC",
-        perkNas: "Docker / NAS",
-        perkLin: "Linux / Pi / OpenWrt",
-        buyBtnPrefix: "Get Multi-Platform Base Station Key (Relay Only)",
-        licLegacyUpgrade: "Free Upgrade for Legacy ¥8 Windows Key Holders: Existing Windows license keys automatically unlock Mac Standalone, Android, Docker NAS, Linux, and OpenWrt at no extra charge!",
-        copyEmailBtn: "Copy Email",
-        foldHashSummary: "Verify File Integrity (SHA-256)",
-        copyBtn: "Copy",
-        privacyLink: "Privacy Policy (Apple)",
-        relayPrivacyLink: "RemoRelay Privacy Notice",
-        disclaimer: "RemoStation and RemoRelay are independent third-party streaming utilities not affiliated with Sony Interactive Entertainment Inc. PlayStation and PS5 are registered trademarks.",
-        copiedToast: "Copied"
+        platCta: "Download Free on the App Store",
+        guideKicker: "Setup Guide & Support",
+        guideTitle: "Enable Built-in Home Relay in Two Minutes",
+        guideSub: "No extra software needed — use a spare iPhone or iPad signed in with your Apple Account.",
+        applePanelTitle: "Built-in Home Relay on Spare iPhone / iPad",
+        applePanelSub: "Connect a spare iPhone or iPad to the same home network as your console, turn on Home Relay inside RemoStation, and your Apple devices sync automatically via iCloud Keychain.",
+        badgeAppleFree: "Included in Apple Universal Purchase",
+        badgeE2EE: "End-to-End Encrypted · Zero Cloud Servers",
+        contactBtn: "Contact Developer",
+        appleS1: "Download RemoStation on the App Store",
+        appleS2: "Turn on Home Relay on a spare iPhone or iPad at home",
+        appleS3: "Pick Home Relay away from home on 5G",
+        foldStandbyTitle: "Tips for Spare iPhone / iPad Standby Station",
+        foldStandbyBody: "Because iOS restricts background sockets, open Settings -> Home Relay -> Enter Standby Base Station Mode, keep the device plugged in, and enable Dim Screen to reduce heat and protect OLED displays.",
+        foldPurchaseTitle: "Free Trial & One-Time Universal Purchase",
+        foldPurchaseBody: "RemoStation is free to download and try — only smooth playback counts toward your trial. Unlock the Full Version with a one-time App Store purchase (never a subscription), shared across iPhone, iPad, and Apple TV.",
+        foldNetTitle: "Troubleshooting Away Connections & IPv6",
+        foldNetBody: "Tap the 2-Minute Network Troubleshooter on your Home Relay card for router IPv6 and firewall checklists, or use the built-in Remote Direct option under Away Play.",
+        privacyLink: "Privacy Policy",
+        disclaimer: "RemoStation is an independent third-party streaming client and is not affiliated with, endorsed by, or authorized by Sony Interactive Entertainment Inc. PlayStation and PS5 are trademarks of their respective owner and are mentioned solely to describe hardware compatibility."
       }
     };
 
     let currentLang = "zh-CN";
-    let currentPlatform = "android";
     const $ = (id) => document.getElementById(id);
-
-    function showToast(text) {
-      const el = $("toast");
-      el.textContent = text;
-      el.hidden = false;
-      clearTimeout(el._t);
-      el._t = setTimeout(() => { el.hidden = true; }, 1900);
-    }
-
-    async function copyText(text) {
-      try {
-        await navigator.clipboard.writeText(text);
-        showToast(I18N[currentLang].copiedToast);
-      } catch {
-        window.prompt("Copy:", text);
-      }
-    }
-
-    function activatePlatformTab(plat, updateHash) {
-      const target = PLATFORMS.includes(plat) ? plat : "android";
-      currentPlatform = target;
-      for (const btn of document.querySelectorAll("[data-plat-tab]")) {
-        btn.setAttribute("aria-selected", btn.getAttribute("data-plat-tab") === target ? "true" : "false");
-      }
-      for (const panel of document.querySelectorAll("[data-plat-panel]")) {
-        panel.hidden = panel.getAttribute("data-plat-panel") !== target;
-      }
-      if (updateHash) {
-        try {
-          history.replaceState(null, "", `#${target}`);
-        } catch {}
-      }
-    }
-
-    const normalizeHashPlatform = (rawHash) => {
-      const h = (rawHash || "").replace(/^#/, "").toLowerCase();
-      if (h === "mac" || h === "macos") return "apple";
-      return PLATFORMS.includes(h) ? h : "";
-    };
-
-    function detectDefaultPlatform() {
-      const mapped = normalizeHashPlatform(window.location.hash);
-      if (mapped) {
-        return { plat: mapped, fromHash: true };
-      }
-      const ua = (navigator.userAgent || "").toLowerCase();
-      if (ua.includes("android")) return { plat: "android", fromHash: false };
-      if (ua.includes("windows")) return { plat: "windows", fromHash: false };
-      if (ua.includes("iphone") || ua.includes("ipad") || ua.includes("macintosh")) {
-        return { plat: "apple", fromHash: false };
-      }
-      if (ua.includes("linux")) return { plat: "linux", fromHash: false };
-      return { plat: "android", fromHash: false };
-    }
-
-    function applyConfig() {
-      $("dlAndroidApkBtn").href = CONFIG.ANDROID_APK_URL;
-      $("hashAndroidText").textContent = `APK SHA-256: ${CONFIG.ANDROID_APK_SHA256}`;
-
-      $("dlMacDmgBtn").href = CONFIG.MACOS_DMG_URL;
-      $("hashMacDmgText").textContent = `macOS Universal DMG SHA-256: ${CONFIG.MACOS_DMG_SHA256}`;
-
-      $("dlAmd64Btn").href = CONFIG.WINDOWS_AMD64_URL;
-      $("dlArm64Btn").href = CONFIG.WINDOWS_ARM64_URL;
-      $("hashAmd64Text").textContent = `x64 SHA-256: ${CONFIG.AMD64_SHA256}`;
-      $("hashArm64Text").textContent = `ARM64 SHA-256: ${CONFIG.ARM64_SHA256}`;
-
-      $("dlLinuxAmd64Btn").href = CONFIG.LINUX_AMD64_URL;
-      $("dlLinuxArm64Btn").href = CONFIG.LINUX_ARM64_URL;
-      $("dlLinuxArmv7Btn").href = CONFIG.LINUX_ARMV7_URL;
-      $("hashLinAmd64Text").textContent = `linux-amd64 SHA-256: ${CONFIG.LINUX_AMD64_SHA256}`;
-      $("hashLinArm64Text").textContent = `linux-arm64 SHA-256: ${CONFIG.LINUX_ARM64_SHA256}`;
-      $("hashLinArmv7Text").textContent = `linux-armv7 SHA-256: ${CONFIG.LINUX_ARMV7_SHA256}`;
-
-      $("linuxOneLinerCode").textContent = CONFIG.LINUX_INSTALL_CMD;
-      $("openwrtCmdText").textContent = CONFIG.OPENWRT_INSTALL_CMD;
-      $("dockerGlobalImageText").textContent = CONFIG.DOCKER_IMAGE_GLOBAL;
-      $("dlDockerAmd64Btn").href = CONFIG.DOCKER_TAR_AMD64_URL;
-      $("dlDockerArm64Btn").href = CONFIG.DOCKER_TAR_ARM64_URL;
-      $("dockerRunCnCode").textContent =
-        `docker run -d --name remorelay --network host --restart unless-stopped -v /volume1/docker/remorelay:/data ${CONFIG.DOCKER_IMAGE_CN}`;
-      $("dockerComposeCode").textContent = [
-        "services:",
-        "  remorelay:",
-        `    image: ${CONFIG.DOCKER_IMAGE_CN}`,
-        "    container_name: remorelay",
-        "    network_mode: host",
-        "    restart: unless-stopped",
-        "    volumes:",
-        "      - ./data:/data",
-        "    environment:",
-        "      - REMORELAY_PLATFORM=nas",
-        "      # - REMORELAY_LICENSE=REMO-XXXXXX-XXXXXX..."
-      ].join("\n");
-
-      $("privacyFooterLink").href = CONFIG.PRIVACY_URL;
-      $("relayPrivacyFooterLink").href = CONFIG.RELAY_PRIVACY_URL;
-
-      const wirePurchaseBtn = (btnId, targetURL) => {
-        const btn = $(btnId);
-        if (!btn) return;
-        if (targetURL) {
-          btn.href = targetURL;
-          btn.target = "_blank";
-          btn.rel = "noopener noreferrer";
-          btn.onclick = null;
-        } else {
-          btn.href = "#universal-license";
-          btn.onclick = (ev) => {
-            ev.preventDefault();
-            $("contactFallback").hidden = false;
-          };
-        }
-      };
-      wirePurchaseBtn("purchaseBtn", CONFIG.PURCHASE_URL);
-      wirePurchaseBtn("buyMacBtn", CONFIG.PURCHASE_URL_MAC);
-      wirePurchaseBtn("buyMacCardBtn", CONFIG.PURCHASE_URL_MAC);
-      wirePurchaseBtn("buyWindowsBtn", CONFIG.PURCHASE_URL_WINDOWS);
-      wirePurchaseBtn("buyWinCardBtn", CONFIG.PURCHASE_URL_WINDOWS);
-      wirePurchaseBtn("buyAndroidBtn", CONFIG.PURCHASE_URL_ANDROID);
-      wirePurchaseBtn("buyAndCardBtn", CONFIG.PURCHASE_URL_ANDROID);
-      wirePurchaseBtn("buyDockerBtn", CONFIG.PURCHASE_URL_LINUX);
-      wirePurchaseBtn("buyLinuxBtn", CONFIG.PURCHASE_URL_LINUX);
-      wirePurchaseBtn("buyLinCardBtn", CONFIG.PURCHASE_URL_LINUX);
-    }
 
     function applyLanguage(lang) {
       currentLang = lang;
@@ -2287,72 +1721,20 @@
           el.textContent = dict[key];
         }
       }
-      const singlePrice = lang === "en-US" ? CONFIG.SINGLE_PRICE_EN : CONFIG.SINGLE_PRICE_ZH;
-      const uniPrice = lang === "en-US" ? CONFIG.UNIVERSAL_PRICE_EN : CONFIG.UNIVERSAL_PRICE_ZH;
-      $("purchaseBtn").textContent = `${dict.buyBtnPrefix} · ${uniPrice}`;
-      $("buyMacBtn").textContent = `${dict.buyMacBtnPrefix} · ${singlePrice}`;
-      $("buyAndroidBtn").textContent = `${dict.buyAndBtnPrefix} · ${singlePrice}`;
-      $("buyWindowsBtn").textContent = `${dict.buyWinBtnPrefix} · ${singlePrice}`;
-      $("buyDockerBtn").textContent = `${dict.buyLinBtnPrefix} · ${singlePrice}`;
-      $("buyLinuxBtn").textContent = `${dict.buyLinBtnPrefix} · ${singlePrice}`;
-      $("buyMacCardBtn").textContent = `${dict.buyMacCardPrefix} · ${singlePrice}`;
-      $("buyWinCardBtn").textContent = `${dict.buyWinCardPrefix} · ${singlePrice}`;
-      $("buyAndCardBtn").textContent = `${dict.buyAndCardPrefix} · ${singlePrice}`;
-      $("buyLinCardBtn").textContent = `${dict.buyLinCardPrefix} · ${singlePrice}`;
-      for (const el of document.querySelectorAll('[data-i18n="goUniversalBtn"]')) {
-        el.textContent = `${dict.goUniversalPrefix} · ${uniPrice}`;
-      }
-
-      for (const block of document.querySelectorAll("[data-lang-block]")) {
-        block.hidden = block.getAttribute("data-lang-block") !== lang;
-      }
       const appStoreURL = lang === "en-US" ? CONFIG.APP_STORE_URL_EN : CONFIG.APP_STORE_URL_ZH;
       for (const link of document.querySelectorAll("[data-app-store-link]")) {
         link.href = appStoreURL;
       }
+      $("privacyFooterLink").href = CONFIG.PRIVACY_URL;
+      $("guideMailBtn").href = lang === "en-US" ? CONFIG.SUPPORT_MAILTO_EN : CONFIG.SUPPORT_MAILTO_ZH;
     }
-
-    for (const btn of document.querySelectorAll("[data-plat-tab]")) {
-      btn.onclick = () => activatePlatformTab(btn.getAttribute("data-plat-tab"), true);
-    }
-
-    window.addEventListener("hashchange", () => {
-      const mapped = normalizeHashPlatform(window.location.hash);
-      if (mapped) {
-        activatePlatformTab(mapped, false);
-        const rawHash = (window.location.hash || "").replace(/^#/, "").toLowerCase();
-        const anchor = $(rawHash) || $(mapped);
-        if (anchor) anchor.scrollIntoView({ behavior: "smooth" });
-      }
-    });
 
     $("langToggleBtn").onclick = () => {
       applyLanguage(currentLang === "zh-CN" ? "en-US" : "zh-CN");
     };
-    $("copyAndroidHashBtn").onclick = () => copyText(CONFIG.ANDROID_APK_SHA256);
-    $("copyMacDmgHashBtn").onclick = () => copyText(CONFIG.MACOS_DMG_SHA256);
-    $("copyMacVerifyCmdBtn").onclick = () => copyText("shasum -a 256 RemoRelay-macos-universal.dmg");
-    $("copyAmd64HashBtn").onclick = () => copyText(CONFIG.AMD64_SHA256);
-    $("copyArm64HashBtn").onclick = () => copyText(CONFIG.ARM64_SHA256);
-    $("copyVerifyCmdBtn").onclick = () => copyText("certutil -hashfile RemoRelay-windows-amd64.exe SHA256");
-    $("copyComposeBtn").onclick = () => copyText($("dockerComposeCode").textContent);
-    $("copyDockerCnBtn").onclick = () => copyText($("dockerRunCnCode").textContent);
-    $("copyDockerGlobalBtn").onclick = () => copyText(`docker pull ${CONFIG.DOCKER_IMAGE_GLOBAL}`);
-    $("copyLinuxCmdBtn").onclick = () => copyText(CONFIG.LINUX_INSTALL_CMD);
-    $("copyOpenWrtCmdBtn").onclick = () => copyText(CONFIG.OPENWRT_INSTALL_CMD);
-    $("copyLinAmd64HashBtn").onclick = () => copyText(CONFIG.LINUX_AMD64_SHA256);
-    $("copyLinArm64HashBtn").onclick = () => copyText(CONFIG.LINUX_ARM64_SHA256);
-    $("copyLinArmv7HashBtn").onclick = () => copyText(CONFIG.LINUX_ARMV7_SHA256);
-    $("copyEmailBtn").onclick = () => copyText(currentLang === "zh-CN" ? CONFIG.SUPPORT_EMAIL_ZH : CONFIG.SUPPORT_EMAIL_EN);
 
-    applyConfig();
-    applyLanguage("zh-CN");
-    const initPlat = detectDefaultPlatform();
-    activatePlatformTab(initPlat.plat, false);
-    if (initPlat.fromHash) {
-      const anchor = $(initPlat.plat);
-      if (anchor) setTimeout(() => anchor.scrollIntoView({ behavior: "smooth" }), 60);
-    }
+    const browserLang = (navigator.language || "").toLowerCase();
+    applyLanguage(browserLang.startsWith("zh") ? "zh-CN" : "en-US");
   </script>
 </body>
 </html>
